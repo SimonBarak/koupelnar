@@ -31,7 +31,7 @@ const PostItem = ({ title, description, tags, image }: PostItemProps) => {
 
       {/* Second column - hidden on mobile, 1/3 on desktop */}
       <div className="md:w-1/3 ">
-        <div className="px-6 py-8 lg:px-10 lg:py-16">
+        <div className="px-6 py-8 lg:px-10 lg:py-16 xl:py-24">
           <div className="flex flex-col gap-4">
             <h2 className="text-2xl font-bold">{title}</h2>
             <p className="text-lg mb-8">
