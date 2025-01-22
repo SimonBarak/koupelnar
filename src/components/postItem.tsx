@@ -11,7 +11,7 @@ const PostItem = ({ title, description, tags, image }: PostItemProps) => {
   return (
     <div className="flex flex-col md:flex-row min-h-[216px] sm:min-h-[241px] md:min-h-[353.5px] lg:min-h-[466px] xl:min-h-[578.5px] border-b first:border-t border-gray-700">
       {/* First column - takes full width on mobile, 2/3 on desktop */}
-      <div className="w-full px-4 py-8 md:w-2/3 flex justify-center items-center md:border-r md:border-gray-700">
+      <div className="w-full py-8 md:w-2/3 flex justify-center items-center md:border-r md:border-gray-700">
         {/* Project cover image */}
         <div
           className="mobile-mockup relative w-full sm:w-[300px] md:w-[450px] lg:w-[600px] xl:w-[750px] 
