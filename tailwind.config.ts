@@ -13,6 +13,9 @@ export default {
         foreground: "var(--foreground)",
         border: "rgb(55, 65, 81)",
       },
+      fontFamily: {
+        sans: ["FKGroteskNeue", "Arial", "Helvetica", "sans-serif"],
+      },
     },
   },
   plugins: [],

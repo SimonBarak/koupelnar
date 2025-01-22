@@ -45,7 +45,7 @@ const PostItem = ({ title, description, tags, image }: PostItemProps) => {
               {tags?.map((tag, index) => (
                 <span
                   key={index}
-                  className="px-5 py-2 text-sm bg-foreground/10 rounded-lg bg-slate-800 font-semibold"
+                  className="px-5 py-2 text-sm bg-foreground/10 rounded-lg bg-slate-800 font-medium"
                 >
                   {tag}
                 </span>

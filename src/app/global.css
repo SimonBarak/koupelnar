@@ -15,14 +15,28 @@
 } */
 
 :root {
-  --background: rgb(17 24 39 / var(--tw-bg-opacity, 1));
+  --background: rgb(5 10 20 / var(--tw-bg-opacity, 1));
   --foreground: #ededed;
+}
+
+@font-face {
+  font-family: "FKGroteskNeue";
+  src: url("/fonts/FKGroteskNeueTrial-Regular.otf") format("opentype");
+  font-weight: regular;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "FKGroteskNeue";
+  src: url("/fonts/FKGroteskNeueTrial-Medium.otf") format("opentype");
+  font-weight: medium;
+  font-style: normal;
 }
 
 body {
   color: var(--foreground);
   background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "FKGroteskNeue", Arial, Helvetica, sans-serif;
 }
 
 .mobile-mockup {
