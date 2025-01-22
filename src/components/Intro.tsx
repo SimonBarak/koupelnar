@@ -76,7 +76,7 @@ export default function Intro() {
               </div>
             </a> */}
             <a
-              className="flex cursor-pointer border-2 border-gray-700 hover:border-blue-500 items-center rounded-lg py-2 px-4 ml-2 mb-2"
+              className="flex cursor-pointer border-2 border-gray-700 hover:border-blue-500 hover:bg-blue-800 items-center rounded-lg py-2 px-4 ml-2 mb-2"
               href="https://www.linkedin.com/in/simon-barak/"
             >
               <Image
@@ -91,7 +91,7 @@ export default function Intro() {
               </div>
             </a>
             <a
-              className="flex cursor-pointer border-2 border-gray-700 hover:border-blue-500 items-center rounded-lg py-2 px-4 ml-2 mb-2"
+              className="flex cursor-pointer border-2 border-gray-700 hover:border-blue-500 hover:bg-blue-800 items-center rounded-lg py-2 px-4 ml-2 mb-2"
               href="https://github.com/simonbarak"
             >
               <Image
@@ -106,7 +106,7 @@ export default function Intro() {
               </div>
             </a>
             <a
-              className="flex cursor-pointer border-2 border-gray-700 hover:border-blue-500 items-center rounded-lg py-2 px-4 ml-2 mb-2"
+              className="flex cursor-pointer border-2 border-gray-700 hover:border-blue-500 hover:bg-blue-800 items-center rounded-lg py-2 px-4 ml-2 mb-2"
               href="mailto:simon@hlasem.com"
             >
               <Image
