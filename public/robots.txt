@@ -1,0 +1,15 @@
+# Allow all crawlers
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://simon-barak.link/sitemap.xml
+
+# Disallow specific paths (uncomment if needed)
+# Disallow: /private/
+# Disallow: /admin/
+# Disallow: /api/
+
+# Block specific crawlers (uncomment if needed)
+# User-agent: BadBot
+# Disallow: / 
