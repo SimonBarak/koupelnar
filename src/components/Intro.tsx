@@ -5,7 +5,9 @@ export default function Intro() {
     <section className="py-12 lg:py-16 xl:py-32 ">
       <div className="mx-auto px-4 max-w-4xl">
         <div>
-          <h1 className="mb-16 text-3xl md:text-6xl">Software Developer</h1>
+          <h1 className="mb-16 text-3xl md:text-6xl font-medium">
+            Software Developer
+          </h1>
         </div>
         <div className="mb-16">
           <div className="md:text-xl mb-4">
@@ -36,7 +38,7 @@ export default function Intro() {
               height={42}
               className="rounded-full"
             />
-            <h1 className="text-xl font-medium">Simon Barak</h1>
+            <h1 className="text-xl">Simon Barak</h1>
           </div>
         </div>
       </div>
