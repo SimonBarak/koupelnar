@@ -13,17 +13,23 @@ export default function Intro() {
           <div className="md:text-xl mb-4">
             <p>
               I&apos;m a software developer and designer, graduated from{" "}
-              <a href="https://www.vut.cz/en" className="text-blue-300">
+              <a
+                href="https://www.vut.cz/en"
+                className="text-blue-400 hover:text-blue-600"
+              >
                 Brno University of Technology
               </a>{" "}
               with a bachelor project{" "}
-              <a href="https://stimme.studio" className="text-blue-300">
+              <a
+                href="https://stimme.studio"
+                className="text-blue-400 hover:text-blue-600"
+              >
                 Stimme.studio
               </a>
               . In the past worked as a prototype developer in{" "}
               <a
                 href="https://www.linkedin.com/company/future-center-europe"
-                className="text-blue-300"
+                className="text-blue-400 hover:text-blue-600"
               >
                 Volkswagen Group Future Center Europe
               </a>
@@ -45,38 +51,8 @@ export default function Intro() {
       <div className="">
         <div className="max-w-4xl mx-auto px-4 mb-2">
           <div className="flex flex-wrap items-baseline justify-start">
-            {/* <a
-              className="flex cursor-pointer border-2 border-gray-700 hover:border-blue-500 items-center rounded-lg py-2 px-4 ml-2 mb-2"
-              href="https://twitter.com/S_SCHIACCI"
-            >
-              <Image
-                className="w-6 h-6 mr-2"
-                src="/ico/icon-twitter.svg"
-                alt="Simon Barak Avatar"
-                width={24}
-                height={24}
-              />
-              <div className="">
-                <div className="leading-none">Twitter</div>
-              </div>
-            </a> */}
-            {/* <a
-              className="flex cursor-pointer border-2 border-gray-700 hover:border-blue-500 items-center rounded-lg py-2 px-4 ml-2 mb-2"
-              href="https://www.instagram.com/simm_eon"
-            >
-              <Image
-                className="w-6 h-6 mr-2"
-                src="/ico/icon-instagram.svg"
-                alt="Simon Barak Avatar"
-                width={24}
-                height={24}
-              />
-              <div className="">
-                <div className="leading-none">Instagram</div>
-              </div>
-            </a> */}
             <a
-              className="flex cursor-pointer border-2 border-gray-700 hover:border-blue-500 hover:bg-blue-800 items-center rounded-lg py-2 px-4 ml-2 mb-2"
+              className="flex cursor-pointer border-2 border-gray-700 hover:border-blue-700 hover:bg-gray-900 items-center rounded-lg py-2 px-4 ml-2 mb-2"
               href="https://www.linkedin.com/in/simon-barak/"
             >
               <Image
@@ -91,7 +67,7 @@ export default function Intro() {
               </div>
             </a>
             <a
-              className="flex cursor-pointer border-2 border-gray-700 hover:border-blue-500 hover:bg-blue-800 items-center rounded-lg py-2 px-4 ml-2 mb-2"
+              className="flex cursor-pointer border-2 border-gray-700 hover:border-blue-700 hover:bg-gray-900 items-center rounded-lg py-2 px-4 ml-2 mb-2"
               href="https://github.com/simonbarak"
             >
               <Image
@@ -106,7 +82,7 @@ export default function Intro() {
               </div>
             </a>
             <a
-              className="flex cursor-pointer border-2 border-gray-700 hover:border-blue-500 hover:bg-blue-800 items-center rounded-lg py-2 px-4 ml-2 mb-2"
+              className="flex cursor-pointer border-2 border-gray-700 hover:border-blue-700 hover:bg-gray-900 items-center rounded-lg py-2 px-4 ml-2 mb-2"
               href="mailto:simon@hlasem.com"
             >
               <Image
