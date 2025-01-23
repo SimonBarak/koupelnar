@@ -13,13 +13,13 @@ const PostItem = ({ title, description, tags, image }: PostItemProps) => {
       {/* First column - takes full width on mobile, 2/3 on desktop */}
       <div className="w-full py-8 md:w-2/3 flex justify-center items-center md:border-r md:border-gray-700">
         {/* Project cover image */}
-        <div className="ipad-mockup relative w-full rounded">
-          <div className="relative w-full h-full px-10  overflow-hidden rounded-xl md:rounded-3xl opacity-90">
+        <div className="ipad-mockup">
+          <div className="relative w-full h-full px-10 overflow-hidden opacity-90 rounded-xl md:rounded-3xl">
             <Image
               src={image || ""}
               alt={`Project cover image, ${title}`}
               fill
-              className="object-cover "
+              className="object-cover"
             />
           </div>
         </div>

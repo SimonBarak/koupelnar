@@ -38,7 +38,7 @@ export default function Intro() {
           </div>
           <div className="flex items-center gap-4 mb-8">
             <Image
-              src="/images/profile-picture-xs.jpeg"
+              src="https://res.cloudinary.com/dhxmg9p4i/image/upload/v1737638129/loners/profile-picture-xs.jpg"
               alt="Simon Barak profile picture"
               width={42}
               height={42}

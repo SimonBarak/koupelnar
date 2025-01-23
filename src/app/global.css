@@ -62,14 +62,20 @@ h-[150px] sm:h-[169px] md:h-[253px] lg:h-[338px] xl:h-[422px] */
     padding: 3px;
   }
   @media (min-width: 768px) {
-    width: 600px;
-    height: 338px;
+    width: 440px;
+    height: 248px;
     border-radius: 15px;
     padding: 4px;
   }
   @media (min-width: 1024px) {
-    width: 750px;
-    height: 422px;
+    width: 614px;
+    height: 345px;
+    border-radius: 24px;
+    padding: 5px;
+  }
+  @media (min-width: 1440px) {
+    width: 720px;
+    height: 405px;
     border-radius: 24px;
     padding: 5px;
   }
