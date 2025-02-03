@@ -83,7 +83,7 @@ export default function Intro() {
             </a>
             <a
               className="flex cursor-pointer border-2 border-gray-700 hover:border-blue-700 hover:bg-gray-900 items-center rounded-lg py-2 px-4 ml-2 mb-2"
-              href="mailto:simon@hlasem.com"
+              href="mailto:hi@simon-barak.link"
             >
               <Image
                 className="w-6 h-6 rounded-full mr-2"
@@ -93,7 +93,7 @@ export default function Intro() {
                 height={24}
               />
               <div className="">
-                <div className="leading-none">simon@hlasem.com</div>
+                <div className="leading-none">hi@simon-barak.link</div>
               </div>
             </a>
           </div>
