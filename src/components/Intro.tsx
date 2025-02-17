@@ -16,8 +16,8 @@ export default function Intro() {
           <div className="max-w-2xl mb-8">
             <div className="md:text-xl mb-4">
               <p>
-                From landing page to payment checkout and dashboard
-                <br /> — with clean design and precieze impelentation.
+                I build web applications with clean design and precise
+                impelentation.
               </p>
             </div>
           </div>

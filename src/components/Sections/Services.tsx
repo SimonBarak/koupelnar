@@ -8,12 +8,12 @@ const services = [
     image: "/images/stack.webp",
   },
   {
-    title: "Custom Dashboards",
-    image: "/images/graph.webp",
+    title: "Dashboard UI",
+    image: "/images/dashboard.webp",
     description: "Stripe integration for secure and efficient transactions.",
   },
   {
-    title: "Online Payments",
+    title: "Stripe Integration",
     image: "/images/print.webp",
     description:
       "Modern authentication is essential for creating user-friendly and secure online products.",
