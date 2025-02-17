@@ -1,3 +1,4 @@
+import { Box, Text } from "@radix-ui/themes";
 import Image from "next/image";
 
 interface PostItemProps {
@@ -28,27 +29,25 @@ const PostItem = ({ title, description, tags, image }: PostItemProps) => {
       {/* Second column - hidden on mobile, 1/3 on desktop */}
       <div className="md:w-1/3 ">
         <div className="px-6 py-8 lg:px-10 lg:py-16 xl:py-24">
-          <div className="">
-            <h2 className="text-xl md:text-2xl font-medium mb-4 md:mb-8">
-              {title}
-            </h2>
-            <p className="text-base lg:text-xl mb-8">
-              {description}
-              {/* One of the most notable achievements of our team at FCE is the
-              development of an AI tool for the Audi design team. Over two
-              years, we designed and built a tool based on the Stable Diffusion
-              generative model. */}
-            </p>
-            <div className="flex flex-wrap gap-2">
-              {tags?.map((tag, index) => (
-                <span
-                  key={index}
-                  className="px-5 py-2 text-sm bg-foreground/10 rounded-lg bg-slate-800 font-medium"
-                >
-                  {tag}
-                </span>
-              ))}
-            </div>
+          <div className="mb-8">
+            <Box>
+              <Text as="div" size="7" weight="bold" className="mb-4">
+                {title}
+              </Text>
+              <Text as="div" size="3" color="gray">
+                {description}
+              </Text>
+            </Box>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            {tags?.map((tag, index) => (
+              <span
+                key={index}
+                className="px-5 py-2 text-sm bg-foreground/10 rounded-lg bg-slate-800 font-medium"
+              >
+                {tag}
+              </span>
+            ))}
           </div>
         </div>
       </div>

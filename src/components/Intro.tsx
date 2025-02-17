@@ -1,13 +1,30 @@
 import Image from "next/image";
+import { Grid } from "./Backgrounds/Grid";
 
 export default function Intro() {
   return (
-    <section className="py-12 lg:py-16 xl:py-32 ">
-      <div className="mx-auto px-4 max-w-4xl">
-        <div>
-          <h1 className="mb-16 text-3xl md:text-6xl font-medium">
-            Software Developer
-          </h1>
+    <section className="container mx-auto py-12 md:py-20 w-full text-left">
+      <div className="flex flex-col md:flex-row md:justify-between md:items-center gap-8 mt-20">
+        <div className="">
+          <div className="mb-10">
+            <h1 className="text-3xl md:text-8xl font-medium">
+              Web Development
+              <br />
+              practice in Berlin
+            </h1>
+          </div>
+          <div className="max-w-2xl mb-8">
+            <div className="md:text-xl mb-4">
+              <p>
+                I build web applications with clean design and precise
+                impelentation.
+              </p>
+            </div>
+          </div>
+
+          {/* <div>
+            <StartButton size={"large"} href={"/contact"} text={"Let's talk"} />
+          </div> */}
         </div>
         <div className="mb-16">
           <div className="md:text-xl mb-4">
@@ -48,59 +65,8 @@ export default function Intro() {
           </div>
         </div>
       </div>
-      <div className="">
-        <div className="max-w-4xl mx-auto px-4 mb-2">
-          <div className="flex flex-wrap items-baseline justify-start">
-            <a
-              className="flex cursor-pointer border-2 border-gray-700 hover:border-blue-700 hover:bg-gray-900 items-center rounded-lg py-2 px-4 ml-2 mb-2"
-              href="https://www.linkedin.com/in/simon-barak/"
-            >
-              <Image
-                className="w-6 h-6 rounded-full mr-2"
-                src="/ico/icon-linkedin.svg"
-                alt="Behance Icon"
-                width={24}
-                height={24}
-              />
-              <div className="">
-                <div className="leading-none">LinkedIn</div>
-              </div>
-            </a>
-            <a
-              className="flex cursor-pointer border-2 border-gray-700 hover:border-blue-700 hover:bg-gray-900 items-center rounded-lg py-2 px-4 ml-2 mb-2"
-              href="https://github.com/simonbarak"
-            >
-              <Image
-                className="w-6 h-6 rounded-full mr-2"
-                src="/ico/icon-github.svg"
-                alt="github icon"
-                width={24}
-                height={24}
-              />
-              <div className="">
-                <div className="leading-none">GitHub</div>
-              </div>
-            </a>
-            <a
-              className="flex cursor-pointer border-2 border-gray-700 hover:border-blue-700 hover:bg-gray-900 items-center rounded-lg py-2 px-4 ml-2 mb-2"
-              href="mailto:hi@simon-barak.link"
-            >
-              <Image
-                className="w-6 h-6 rounded-full mr-2"
-                src="/ico/icon-mail.svg"
-                alt="Avatar of Jonathan Reinink"
-                width={24}
-                height={24}
-              />
-              <div className="">
-                <div className="leading-none">hi@simon-barak.link</div>
-              </div>
-            </a>
-          </div>
-        </div>
-        <div className="max-w-4xl mx-auto">
-          <div className="flex flex-wrap px-4"></div>
-        </div>
+      <div className="absolute inset-0 -z-10 overflow-hidden">
+        <Grid />
       </div>
     </section>
   );

@@ -1,6 +1,15 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { Theme } from "@radix-ui/themes";
+
+// Rest of the CSS
+import "@radix-ui/themes/styles.css";
+//import "@radix-ui/themes/components.css";
+//import "@radix-ui/themes/utilities.css";
+
 import "./global.css";
+// import Link from "next/link";
+import Header from "@/components/Header";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -19,15 +28,24 @@ export const metadata: Metadata = {
 
 export default function RootLayout({
   children,
+  modal,
 }: Readonly<{
   children: React.ReactNode;
+  modal: React.ReactNode;
 }>) {
   return (
     <html lang="en">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        {children}
+        <Theme appearance="dark">
+          <div>{modal}</div>
+          <Header />
+          {children}
+          <footer className="flex justify-center items-center h-96">
+            <div className="text-gray-11">===|===</div>
+          </footer>
+        </Theme>
       </body>
     </html>
   );

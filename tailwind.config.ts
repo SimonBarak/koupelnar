@@ -6,17 +6,15 @@ export default {
     "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
   ],
-  theme: {
-    extend: {
-      colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
-        border: "rgb(55, 65, 81)",
-      },
-      fontFamily: {
-        sans: ["FKGroteskNeue", "Arial", "Helvetica", "sans-serif"],
-      },
-    },
-  },
+  // theme: {
+  //   extend: {
+  //     // colors: {
+  //     //   border: "rgb(55, 65, 81)",
+  //     // },
+  //     // fontFamily: {
+  //     //   sans: ["FKGroteskNeue", "Arial", "Helvetica", "sans-serif"],
+  //     // },
+  //   },
+  // },
   plugins: [],
 } satisfies Config;
