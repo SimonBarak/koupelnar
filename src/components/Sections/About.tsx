@@ -30,7 +30,9 @@ export default function About() {
           >
             Volkswagen Group Future Center Europe
           </a>
-          . Currently I live in Berlin and work as a freelancer.
+          .
+          <br />
+          Currently I live in Berlin and work as a freelancer.
         </p>
       </div>
     </section>

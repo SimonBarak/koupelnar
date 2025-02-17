@@ -22,9 +22,9 @@ export default function Intro() {
             </div>
           </div>
 
-          <div>
+          {/* <div>
             <StartButton size={"large"} href={"/contact"} text={"Let's talk"} />
-          </div>
+          </div> */}
         </div>
         <div className="hidden lg:flex flex-1 justify-center items-center">
           <Image
