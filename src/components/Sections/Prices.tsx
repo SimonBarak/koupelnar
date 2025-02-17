@@ -1,6 +1,6 @@
 export default function Prices() {
   return (
-    <section className="container mx-auto py-20">
+    <section className="container px-4 mx-auto py-20">
       <div className="my-20">
         <span className="text-4xl font-medium">Prices</span>
         <span className="text-gray-600 text-4xl">

@@ -2,7 +2,7 @@
 
 export default function About() {
   return (
-    <section id="about" className="container mx-auto py-20">
+    <section id="about" className="container mx-auto px-4 py-20">
       <div className="my-20">
         <span className="text-4xl font-medium">About me</span>
         <span className="text-gray-600 text-4xl"></span>

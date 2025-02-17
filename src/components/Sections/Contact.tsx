@@ -3,10 +3,9 @@ import { Text } from "@radix-ui/themes";
 
 export default function Contact() {
   return (
-    <section id="contact" className="container mx-auto py-20">
+    <section id="contact" className="container px-4 mx-auto py-20">
       <div className="my-20">
         <span className="text-4xl font-medium">Contact</span>
-        <span className="text-gray-600 text-4xl"> - Let&apos;s talk</span>
       </div>
       <div className="flex flex-col md:flex-row justify-between max-w-4xl">
         <div className="-">

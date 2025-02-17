@@ -30,7 +30,7 @@ const posts = [
 export default function Examples() {
   return (
     <section id="casestudies">
-      <div className="container mx-auto py-14 md:py-20 w-full text-left">
+      <div className="container px-4 mx-auto py-14 md:py-20 w-full text-left">
         <div className="">
           <span className="text-4xl font-medium">Case studies</span>
           <span className="text-gray-600 text-4xl"> - hands on projects</span>

@@ -2,18 +2,18 @@ import CardA from "@/components/Cards/Card_A";
 
 const services = [
   {
-    title: "Full Stack Dev",
+    title: "Full-Stack Dev",
     description:
       "Building full-stack solutions with Next.js, industry standards for web applications.",
     image: "/images/stack.webp",
   },
   {
-    title: "Custom Dashboards",
-    image: "/images/graph.webp",
+    title: "Dashboard UI",
+    image: "/images/dashboard.webp",
     description: "Stripe integration for secure and efficient transactions.",
   },
   {
-    title: "Online Payments",
+    title: "Stripe Integration",
     image: "/images/print.webp",
     description:
       "Modern authentication is essential for creating user-friendly and secure online products.",
@@ -22,7 +22,7 @@ const services = [
 
 export default function Services() {
   return (
-    <section className="container mx-auto py-14 md:py-20 w-full text-left">
+    <section className="container px-4 mx-auto py-14 md:py-20 w-full text-left">
       <div className="my-20">
         <span className="text-4xl font-medium">Services</span>
         <span className="text-gray-600 text-4xl"> - Next.js, Stripe</span>
