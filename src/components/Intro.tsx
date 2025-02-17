@@ -26,7 +26,7 @@ export default function Intro() {
               >
                 Stimme.studio
               </a>
-              . In the past worked as a prototype developer in{" "}
+              . In the past, I worked as a prototype developer in{" "}
               <a
                 href="https://www.linkedin.com/company/future-center-europe"
                 className="text-blue-400 hover:text-blue-600"
