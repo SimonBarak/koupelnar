@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { Grid } from "./Backgrounds/Grid";
-import StartButton from "./StartButton";
+//import StartButton from "./StartButton";
 export default function Intro() {
   return (
     <section className="container mx-auto px-4 py-12 md:py-20 w-full text-left">
