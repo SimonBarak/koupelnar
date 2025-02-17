@@ -2,18 +2,18 @@ import CardA from "@/components/Cards/Card_A";
 
 const services = [
   {
-    title: "Full-Stack Dev",
+    title: "Full Stack Dev",
     description:
       "Building full-stack solutions with Next.js, industry standards for web applications.",
     image: "/images/stack.webp",
   },
   {
-    title: "Dashboard UI",
-    image: "/images/dashboard.webp",
+    title: "Custom Dashboards",
+    image: "/images/graph.webp",
     description: "Stripe integration for secure and efficient transactions.",
   },
   {
-    title: "Stripe Integration",
+    title: "Online Payments",
     image: "/images/print.webp",
     description:
       "Modern authentication is essential for creating user-friendly and secure online products.",
