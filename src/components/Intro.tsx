@@ -28,7 +28,7 @@ export default function Intro() {
         </div>
         <div className="hidden lg:flex flex-1 justify-center items-center">
           <Image
-            src="/images/portrait_a.webp"
+            src="https://res.cloudinary.com/dhxmg9p4i/image/upload/v1739893512/loners/xilh4yzhcu3ghcxchl47.webp"
             alt="Simon Barak profile picture"
             width={200}
             height={300}

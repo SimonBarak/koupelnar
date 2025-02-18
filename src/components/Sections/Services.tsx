@@ -5,16 +5,19 @@ const services = [
     title: "Full Stack Dev",
     description:
       "Building full-stack solutions with Next.js, industry standards for web applications.",
-    image: "/images/stack.webp",
+    image:
+      "https://res.cloudinary.com/dhxmg9p4i/image/upload/v1739893511/loners/zav2fv3tk9xidqerrcai.webp",
   },
   {
     title: "Dashboard UI",
-    image: "/images/dashboard.webp",
+    image:
+      "https://res.cloudinary.com/dhxmg9p4i/image/upload/v1739893511/loners/gbz7abybtchi7euxhanr.webp",
     description: "Stripe integration for secure and efficient transactions.",
   },
   {
     title: "Stripe Integration",
-    image: "/images/print.webp",
+    image:
+      "https://res.cloudinary.com/dhxmg9p4i/image/upload/v1739893511/loners/phcnwzlat6bkuthiwah3.webp",
     description:
       "Modern authentication is essential for creating user-friendly and secure online products.",
   },
