@@ -30,12 +30,13 @@ const posts = [
 export default function Examples() {
   return (
     <section id="casestudies">
-      <div className="container px-4 mx-auto py-14 md:py-20 w-full text-left">
-        <div className="">
-          <span className="text-4xl font-medium">Case studies</span>
-          <span className="text-gray-600 text-4xl"> - hands on projects</span>
+      {/* <div className="border-t border-gray-700">
+        <div className="container px-4 mx-auto py-14 md:py-20 w-full">
+          <div className="text-2xl md:text-4xl font-medium">
+            <span className="">Case Studies</span>
+          </div>
         </div>
-      </div>
+      </div> */}
       <div>
         {posts.map((post) => (
           <PostItem key={post.title} {...post} />

@@ -15,7 +15,7 @@ const PostItem = ({ title, description, tags, image }: PostItemProps) => {
       <div className="w-full py-8 md:w-2/3 flex justify-center items-center md:border-r md:border-gray-700">
         {/* Project cover image */}
         <div className="ipad-mockup">
-          <div className="relative w-full h-full px-10 overflow-hidden opacity-90 rounded-xl md:rounded-3xl">
+          <div className="ipad-mockup-glass relative w-full h-full px-10 overflow-hidden opacity-90 ">
             <Image
               src={image || ""}
               alt={`Project cover image, ${title}`}
@@ -31,7 +31,7 @@ const PostItem = ({ title, description, tags, image }: PostItemProps) => {
         <div className="px-6 py-8 lg:px-10 lg:py-16 xl:py-24">
           <div className="mb-8">
             <Box>
-              <Text as="div" size="7" weight="bold" className="mb-4">
+              <Text as="div" size="7" weight="medium" className="mb-4">
                 {title}
               </Text>
               <Text as="div" size="3" color="gray">
@@ -43,7 +43,7 @@ const PostItem = ({ title, description, tags, image }: PostItemProps) => {
             {tags?.map((tag, index) => (
               <span
                 key={index}
-                className="px-5 py-2 text-sm bg-foreground/10 rounded-lg bg-slate-800 font-medium"
+                className="px-5 py-2 text-sm font-medium rounded-xl bg-gray-800"
               >
                 {tag}
               </span>
