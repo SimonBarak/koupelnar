@@ -43,7 +43,7 @@ export default function RootLayout({
           <Header />
           {children}
           <footer className="flex justify-center items-center h-96">
-            <div className="text-gray-11">===|===</div>
+            <div className="text-gray-11">{"(((_)))"}</div>
           </footer>
         </Theme>
       </body>
