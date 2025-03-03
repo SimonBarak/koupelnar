@@ -21,23 +21,6 @@ export default function Contact() {
                   <Text size="5">hi@simonbarak.de</Text>
                 </td>
               </tr>
-              <tr className="align-top">
-                <td className="pb-8 pr-8">
-                  <span className="font-semibold text-gray-500">
-                    <Text weight="medium" color="gray">
-                      ADDRESS:
-                    </Text>
-                  </span>
-                </td>
-                <td className="pb-16">
-                  <p>
-                    <Text size="5">Strallauer Allee 17b</Text>
-                  </p>
-                  <p>
-                    <Text size="5">Berlin, Germany</Text>
-                  </p>
-                </td>
-              </tr>
             </tbody>
           </table>
           <div className="flex flex-wrap items-baseline">

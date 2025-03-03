@@ -7,7 +7,7 @@ export default function TextWriter() {
   // Write JS animation of text writer
 
   const textArrays = [
-    "Svelete Advocate",
+    "Svelte Advocate",
     "Living in Berlin",
     "Technology Enthusiast",
     "Fullstack Developer",
