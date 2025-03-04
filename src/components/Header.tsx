@@ -3,7 +3,7 @@ import Link from "next/link";
 export default function Header() {
   return (
     <header className="fixed top-0 w-full z-50 backdrop-blur-[20px] supports-[backdrop-filter]:bg-[--slate-1]/90">
-      <div className="p-5 px-10 xl:px-16">
+      <div className="p-4 md:py-6 md:px-8 xl:px-16">
         <div className="flex items-center">
           <div className="grow font-bold text-[--slate-12]">
             <Link href={"/"}>

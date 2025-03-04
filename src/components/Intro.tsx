@@ -9,13 +9,13 @@ export default function Intro() {
         <div className="flex flex-col md:flex-row md:justify-between md:items-center gap-8">
           <div className="">
             <div className="mb-12">
-              <div className="text-xl md:text-4xl font-medium mb-2">
+              <div className="text-2xl md:text-4xl font-medium mb-2">
                 Hi, I&apos;m
               </div>
-              <h1 className="text-2xl md:text-6xl font-medium">Simon Barak</h1>
+              <h1 className="text-4xl md:text-6xl font-medium">Simon Barak</h1>
             </div>
             <div className="mb-20">
-              <h2 className="text-xl md:text-4xl font-medium">
+              <h2 className="text-2xl md:text-4xl font-medium">
                 <span>{">"}</span> <MachineWriter />
               </h2>
             </div>
