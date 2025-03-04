@@ -7,10 +7,11 @@ export default function TextWriter() {
   // Write JS animation of text writer
 
   const textArrays = [
-    "Voice Interfaces",
     "Living in Berlin",
     "Technology Enthusiast",
     "Fullstack Developer",
+    "Svelte Advocate",
+    "Stripe Integration Expert",
   ];
 
   const [currentIndex, setCurrentIndex] = useState(0);
