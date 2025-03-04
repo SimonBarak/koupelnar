@@ -11,7 +11,7 @@ export default function TextWriter() {
     "Technology Enthusiast",
     "Fullstack Developer",
     "Svelte Advocate",
-    "Stripe Integration Expert",
+    "API's plumber",
   ];
 
   const [currentIndex, setCurrentIndex] = useState(0);
