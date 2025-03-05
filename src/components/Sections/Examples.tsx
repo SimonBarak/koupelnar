@@ -11,24 +11,24 @@ const posts = [
       "https://res.cloudinary.com/dhxmg9p4i/image/upload/v1737638130/loners/editor.jpg",
   },
   {
+    title: "Stimme.studio",
+    description:
+      "This project originated as my bachelor's thesis at the Technical University in Brno. It is a tool designed to generate audio from text using Azure audio models.",
+    tags: ["Svelte", "Microsoft Azure", "React", "Next.js"],
+    image:
+      "https://res.cloudinary.com/dhxmg9p4i/image/upload/v1741167305/loners/y1fkpslirsrqcentzayx.jpg",
+    link: {
+      text: "View landing page",
+      url: "https://editor.loners.studio",
+    },
+  },
+  {
     title: "Navigation Assistant",
     description:
       "I was part of a team specializing in voice assistants. We developed numerous prototypes that combined AI capabilities in navigation",
     tags: ["Mapbox", "LLMs", "OpenAi", "React"],
     image:
       "https://res.cloudinary.com/dhxmg9p4i/image/upload/v1737638130/loners/mapbox-2.jpg",
-  },
-  {
-    title: "Stimme.studio",
-    description:
-      "This project originated as my bachelor's thesis at the Technical University in Brno. It is a tool designed to generate audio from text using Azure audio models.",
-    tags: ["Svelte", "Microsoft Azure", "React", "Next.js"],
-    image:
-      "https://res.cloudinary.com/dhxmg9p4i/image/upload/v1737638130/loners/stimme.jpg",
-    link: {
-      text: "View landing page",
-      url: "https://editor.loners.studio",
-    },
   },
 ];
 
