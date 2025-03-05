@@ -6,6 +6,7 @@ const posts = [
     description:
       "One of the most notable achievements of our team at FCE is the development of an AI tool for the Audi design team. Over two years, we designed and built a tool based on the Stable Diffusion generative model.",
     tags: ["Stable Diffusion", "Svelte", "AWS"],
+
     image:
       "https://res.cloudinary.com/dhxmg9p4i/image/upload/v1737638130/loners/editor.jpg",
   },
@@ -24,6 +25,10 @@ const posts = [
     tags: ["Svelte", "Microsoft Azure", "React", "Next.js"],
     image:
       "https://res.cloudinary.com/dhxmg9p4i/image/upload/v1737638130/loners/stimme.jpg",
+    link: {
+      text: "View landing page",
+      url: "https://editor.loners.studio",
+    },
   },
 ];
 

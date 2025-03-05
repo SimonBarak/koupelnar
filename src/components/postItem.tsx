@@ -2,13 +2,17 @@ import { Box, Text } from "@radix-ui/themes";
 import Image from "next/image";
 
 interface PostItemProps {
-  title?: string;
-  description?: string;
-  tags?: string[];
-  image?: string;
+  title: string;
+  description: string;
+  tags: string[];
+  image: string;
+  link?: {
+    text: string;
+    url: string;
+  };
 }
 
-const PostItem = ({ title, description, tags, image }: PostItemProps) => {
+const PostItem = ({ title, description, tags, image, link }: PostItemProps) => {
   return (
     <div className="flex flex-col md:flex-row min-h-[216px] sm:min-h-[241px] md:min-h-[353.5px] lg:min-h-[466px] xl:min-h-[578.5px] border-b first:border-t border-gray-700">
       {/* First column - takes full width on mobile, 2/3 on desktop */}
@@ -37,6 +41,15 @@ const PostItem = ({ title, description, tags, image }: PostItemProps) => {
               <Text as="div" size="3" color="gray">
                 {description}
               </Text>
+              {link && (
+                <div className="mt-4">
+                  <a href={link.url} target="_blank" rel="noopener noreferrer">
+                    <Text as="div" size="3" color="blue">
+                      {link.text}
+                    </Text>
+                  </a>
+                </div>
+              )}
             </Box>
           </div>
           <div className="flex flex-wrap gap-2">
