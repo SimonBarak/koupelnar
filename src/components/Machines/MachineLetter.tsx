@@ -15,7 +15,7 @@ export default function MachineLetter({ letter, delay }: MachineLetterProps) {
     let cycles = 0;
     setTimeout(() => {
       const interval = setInterval(() => {
-        if (cycles >= 10) {
+        if (cycles >= 3) {
           clearInterval(interval);
           setFinnalLetter(letter);
           return;
@@ -27,7 +27,7 @@ export default function MachineLetter({ letter, delay }: MachineLetterProps) {
           ]
         );
         cycles++;
-      }, 120);
+      }, 20);
 
       return () => clearInterval(interval);
     }, delay);
