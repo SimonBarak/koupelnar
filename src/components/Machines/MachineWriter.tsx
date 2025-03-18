@@ -11,7 +11,6 @@ export default function TextWriter() {
     "Technology Enthusiast",
     "Fullstack Developer",
     "I am here to build exciting things",
-    "API's plumber",
   ];
 
   const [currentIndex, setCurrentIndex] = useState(0);
