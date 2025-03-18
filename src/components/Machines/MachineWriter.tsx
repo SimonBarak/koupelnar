@@ -10,7 +10,7 @@ export default function TextWriter() {
     "Living in Berlin",
     "Technology Enthusiast",
     "Fullstack Developer",
-    "Svelte Advocate",
+    "I am here to build exciting things",
     "API's plumber",
   ];
 
