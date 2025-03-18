@@ -19,7 +19,7 @@ export default function Intro() {
                 <span>{">"}</span> <MachineWriter />
               </h2>
             </div>
-            <div className="mb-10">
+            <div className="">
               <ContactButtons />
             </div>
           </div>

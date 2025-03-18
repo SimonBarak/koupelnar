@@ -19,7 +19,7 @@ const posts = [
       "https://res.cloudinary.com/dhxmg9p4i/image/upload/v1741167305/loners/y1fkpslirsrqcentzayx.jpg",
     link: {
       text: "View landing page",
-      url: "https://editor.loners.studio",
+      url: "https://stimme.studio",
     },
   },
   {
@@ -34,14 +34,7 @@ const posts = [
 
 export default function Examples() {
   return (
-    <section id="casestudies">
-      {/* <div className="border-t border-gray-700">
-        <div className="container px-4 mx-auto py-14 md:py-20 w-full">
-          <div className="text-2xl md:text-4xl font-medium">
-            <span className="">Case Studies</span>
-          </div>
-        </div>
-      </div> */}
+    <section id="casestudies" className="pt-20">
       <div>
         {posts.map((post) => (
           <PostItem key={post.title} {...post} />
