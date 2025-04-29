@@ -15,13 +15,16 @@ export default function Header() {
           <div></div>
           <nav className="hidden sm:flex gap-6 items-center">
             <div className="text-[--slate-11] hover:text-[--slate-12]">
-              <Link href="#casestudies">Case Studies</Link>
+              <Link href="/casestudies">Case Studies</Link>
             </div>
             <div className="text-[--slate-11] hover:text-[--slate-12]">
-              <Link href="#about">About</Link>
+              <Link href="/projects">Projects</Link>
             </div>
             <div className="text-[--slate-11] hover:text-[--slate-12]">
-              <Link href="#contact">Contact</Link>
+              <Link href="/#about">About</Link>
+            </div>
+            <div className="text-[--slate-11] hover:text-[--slate-12]">
+              <Link href="/#contact">Contact</Link>
             </div>
           </nav>
         </div>

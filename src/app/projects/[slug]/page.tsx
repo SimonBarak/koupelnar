@@ -1,0 +1,47 @@
+import { allProjects } from "@/data/projects";
+import { notFound } from "next/navigation";
+import MockupItemLg from "@/components/MockupItemLg";
+import Contact from "@/components/Sections/Contact";
+
+interface Props {
+  params: {
+    slug: string;
+  };
+}
+
+export default async function ProjectPage({ params }: Props) {
+  const post = allProjects.find((project) => project.slug === params.slug);
+
+  if (!post) {
+    notFound();
+  }
+
+  return (
+    <div className="container mx-auto px-4 lg:px-20 py-20 max-w-7xl">
+      <div className="pt-16">
+        <div className="max-w-2xl mx-auto">
+          <h1 className="text-4xl font-medium text-center mb-8">
+            {post.title}
+          </h1>
+          <div className="text-center">
+            <div className="text-gray-500 dark:text-gray-400 mb-8">
+              {post.year}
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <MockupItemLg {...post} />
+      </div>
+      <div className="mt-16">
+        <div className="max-w-2xl mx-auto">
+          <p className="text-lg md:text-xl">{post.description}</p>
+        </div>
+      </div>
+
+      <section className="py-20">
+        <Contact />
+      </section>
+    </div>
+  );
+}

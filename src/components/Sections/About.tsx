@@ -40,7 +40,7 @@ export default function About() {
             </div>
           </div>
         </div>
-        <div className="hidden lg:flex flex-1 justify-center items-center">
+        <div className="flex flex-1 justify-center items-center">
           <Image
             src="https://res.cloudinary.com/dhxmg9p4i/image/upload/v1739893512/loners/xilh4yzhcu3ghcxchl47.webp"
             alt="Simon Barak profile picture"

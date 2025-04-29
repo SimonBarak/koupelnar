@@ -1,66 +1,59 @@
-import Image from "next/image";
+import { AnchorButton } from "../Buttons/AnchorButton";
 
 export default function ContactButtons() {
   return (
     <div>
-      <div className="flex flex-wrap items-baseline">
-        <a
-          className="flex cursor-pointer border-2 border-gray-700 hover:border-blue-700 hover:bg-gray-900 items-center rounded-lg py-2 px-4 ml-2 mb-2"
-          href="https://www.linkedin.com/in/simon-barak/"
-        >
-          <Image
-            alt="LinkedIn Icon"
-            loading="lazy"
-            width="24"
-            height="24"
-            decoding="async"
-            data-nimg="1"
-            className="w-6 h-6 rounded-full mr-2"
-            style={{ color: "transparent" }}
-            src="/ico/icon-linkedin.svg"
-          />
-          <div>
-            <div className="leading-none">LinkedIn</div>
+      <div className="flex flex-wrap gap-2 items-baseline">
+        <AnchorButton href="https://www.linkedin.com/in/simon-barak/">
+          <div className="flex gap-2">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              fill="currentColor"
+              viewBox="0 0 16 16"
+            >
+              <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z" />
+            </svg>
+            <span>LinkedIn</span>
           </div>
-        </a>
-        <a
-          className="flex cursor-pointer border-2 border-gray-700 hover:border-blue-700 hover:bg-gray-900 items-center rounded-lg py-2 px-4 ml-2 mb-2"
-          href="https://github.com/simonbarak"
-        >
-          <Image
-            alt="GitHub Icon"
-            loading="lazy"
-            width="24"
-            height="24"
-            decoding="async"
-            data-nimg="1"
-            className="w-6 h-6 rounded-full mr-2"
-            style={{ color: "transparent" }}
-            src="/ico/icon-github.svg"
-          />
-          <div>
-            <div className="leading-none">GitHub</div>
+        </AnchorButton>
+        <AnchorButton href="https://github.com/simonbarak">
+          <div className="flex gap-2">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              fill="currentColor"
+              viewBox="0 0 16 16"
+            >
+              <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8" />
+            </svg>
+            <span>GitHub</span>
           </div>
-        </a>
-        <a
-          className="flex cursor-pointer border-2 border-gray-700 hover:border-blue-700 hover:bg-gray-900 items-center rounded-lg py-2 px-4 ml-2 mb-2"
-          href="mailto:hi@simonbarak.de"
-        >
-          <Image
-            alt="Email Icon"
-            loading="lazy"
-            width="24"
-            height="24"
-            decoding="async"
-            data-nimg="1"
-            className="w-6 h-6 rounded-full mr-2"
-            style={{ color: "transparent" }}
-            src="/ico/icon-mail.svg"
-          />
-          <div>
-            <div className="leading-none">hi@simonbarak.de</div>
+        </AnchorButton>
+        <AnchorButton href="/">
+          <div className="flex gap-2">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 200 200"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M184.12 52.4725L177.294 45.6465L114.063 108.877C106.159 116.781 92.8665 116.781 84.9627 108.877L21.7323 46.0058L14.9062 52.8318L61.9698 99.8954L14.9062 146.959L21.7323 153.785L68.7958 106.721L78.1367 116.062C83.8849 121.81 91.4295 125.044 99.3333 125.044C107.237 125.044 114.782 121.81 120.53 116.062L129.871 106.721L176.934 153.785L183.76 146.959L136.697 99.8954L184.12 52.4725Z"
+                fill="currentColor"
+              />
+              <path
+                d="M170.826 166H28.9172C20.6542 166 13.8281 159.174 13.8281 150.911V49.5985C13.8281 41.3354 20.6542 34.5094 28.9172 34.5094H170.826C179.09 34.5094 185.916 41.3354 185.916 49.5985V150.911C185.916 159.174 179.09 166 170.826 166ZM28.5579 44.2095C25.6838 44.2095 23.5283 46.3651 23.5283 49.2392V150.552C23.5283 153.426 25.6838 155.581 28.5579 155.581H170.467C173.341 155.581 175.497 153.426 175.497 150.552V49.2392C175.497 46.3651 173.341 44.2095 170.467 44.2095H28.5579Z"
+                fill="currentColor"
+              />
+            </svg>
+
+            <span>hi@simonbarak.de</span>
           </div>
-        </a>
+        </AnchorButton>
       </div>
     </div>
   );

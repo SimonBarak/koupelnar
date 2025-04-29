@@ -1,13 +1,11 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import { Theme } from "@radix-ui/themes";
+import { ThemeProvider } from "@/components/ThemeProvider";
 
 // Rest of the CSS
 import "@radix-ui/themes/styles.css";
-//import "@radix-ui/themes/components.css";
-//import "@radix-ui/themes/utilities.css";
 
-import "./global.css";
+import "./globals.css";
 // import Link from "next/link";
 import Header from "@/components/Header";
 
@@ -38,14 +36,14 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <Theme appearance="dark">
+        <ThemeProvider>
           <div>{modal}</div>
           <Header />
           {children}
           <footer className="flex justify-center items-center h-96">
-            <div className="text-gray-11">{"((( )))"}</div>
+            <div className="text-gray-11">{"© 2025 Simon Barak"}</div>
           </footer>
-        </Theme>
+        </ThemeProvider>
       </body>
     </html>
   );
