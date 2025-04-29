@@ -5,25 +5,46 @@ import matter from "gray-matter";
 import fs from "fs";
 import path from "path";
 import { visit } from "unist-util-visit";
+import {
+  Paragraph,
+  Image,
+  Root,
+  Blockquote,
+  FootnoteDefinition,
+  ListItem,
+} from "mdast";
 
 const blocksDirectory = path.join(process.cwd(), "src/content/blocks");
 
 // Custom plugin to unwrap images from p tags
 function unwrapImages() {
-  return (tree: any) => {
-    visit(tree, "paragraph", (node, index, parent) => {
-      if (node.children.length === 1 && node.children[0].type === "image") {
-        parent.children[index] = node.children[0];
+  return (tree: Root) => {
+    visit(
+      tree,
+      "paragraph",
+      (
+        node: Paragraph,
+        index: number | undefined,
+        parent: Root | Blockquote | FootnoteDefinition | ListItem | undefined
+      ) => {
+        if (
+          index !== undefined &&
+          parent &&
+          node.children.length === 1 &&
+          node.children[0].type === "image"
+        ) {
+          parent.children[index] = node.children[0] as Image;
+        }
       }
-    });
+    );
   };
 }
 
-interface BlockData {
-  title?: string;
-  date?: string;
-  [key: string]: unknown;
-}
+// interface BlockData {
+//   title?: string;
+//   date?: string;
+//   [key: string]: unknown;
+// }
 
 interface Block {
   slug: string;

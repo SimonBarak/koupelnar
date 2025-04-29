@@ -29,5 +29,3 @@ After the payment is successful, users are automatically redirected back to Stim
 ## Conclusion
 
 With this simple two-step process — email verification followed by Stripe Checkout — we've created a payment flow that's both fast and secure. No unnecessary forms, no complicated steps, just a smooth experience from start to finish.
-
-Visit [my website](https://simonbarak.de) for more information.

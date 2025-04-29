@@ -2,7 +2,7 @@ import ContactButtons from "../Groups/ContactButtons";
 
 export default function Contact() {
   return (
-    <section id="contact" className="container px-4 mx-auto py-20">
+    <section id="contact" className="max-w-6xl mx-auto px-4 py-20">
       <div className="my-20">
         <p className="text-4xl font-medium mb-8">Contact</p>
 

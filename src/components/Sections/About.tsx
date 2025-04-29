@@ -4,7 +4,7 @@ export default function About() {
   return (
     <section
       id="about"
-      className="container mx-auto px-4 py-12 md:py-20 w-full text-left"
+      className="max-w-6xl mx-auto px-4 py-12 md:py-20 w-full text-left"
     >
       <div className="flex flex-col md:flex-row md:justify-between md:items-center gap-8 mt-20">
         <div className="">

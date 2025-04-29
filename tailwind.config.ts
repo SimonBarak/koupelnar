@@ -2,19 +2,35 @@ import type { Config } from "tailwindcss";
 import typography from "@tailwindcss/typography";
 
 export default {
-  darkMode: "media",
+  darkMode: ["class", '[data-theme="dark"]'],
   content: [
     "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
   ],
   theme: {
+    container: {
+      center: true,
+      padding: "1rem",
+      screens: {
+        sm: "600px",
+        md: "728px",
+        lg: "984px",
+        xl: "1240px",
+        "2xl": "1440px",
+      },
+    },
     extend: {
+      colors: {
+        background: "var(--background)",
+        foreground: "var(--foreground)",
+      },
       typography: {
         DEFAULT: {
           css: {
-            maxWidth: "65ch",
+            maxWidth: "100ch",
             margin: "0 auto",
+            color: "var(--foreground)",
             img: {
               maxWidth: "100%",
               marginTop: "2em",
@@ -31,19 +47,19 @@ export default {
               fontSize: "0.875rem",
               color: "rgb(107 114 128)",
             },
-            h1: { maxWidth: "65ch", margin: "0 auto" },
+            h1: { maxWidth: "80ch", margin: "0 auto" },
             h2: {
-              maxWidth: "65ch",
+              maxWidth: "80ch",
               margin: "0 auto",
               marginTop: "2em",
               marginBottom: "1em",
             },
-            h3: { maxWidth: "65ch" },
-            h4: { maxWidth: "65ch" },
-            p: { maxWidth: "65ch" },
-            ul: { maxWidth: "65ch" },
-            ol: { maxWidth: "65ch" },
-            blockquote: { maxWidth: "65ch" },
+            h3: { maxWidth: "80ch" },
+            h4: { maxWidth: "80ch" },
+            p: { maxWidth: "80ch" },
+            ul: { maxWidth: "80ch" },
+            ol: { maxWidth: "80ch" },
+            blockquote: { maxWidth: "80ch" },
           },
         },
         lg: {
