@@ -3,17 +3,14 @@ import { notFound } from "next/navigation";
 import MockupItemLg from "@/components/MockupItemLg";
 import Contact from "@/components/Sections/Contact";
 
-interface Props {
-  params: {
-    slug: string;
-  };
-}
+export type ParamsType = Promise<{ slug: string }>;
 
-export default async function ProjectPage({ params }: Props) {
-  const post = allProjects.find((project) => project.slug === params.slug);
+export default async function ProjectPage(props: { params: ParamsType }) {
+  const { slug } = await props.params;
+  const post = allProjects.find((project) => project.slug === slug);
 
   if (!post) {
-    notFound();
+    return notFound();
   }
 
   return (

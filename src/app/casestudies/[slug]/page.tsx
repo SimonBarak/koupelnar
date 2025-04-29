@@ -1,22 +1,23 @@
-import { getBlogPostBySlug } from "@/lib/markdown";
+import { getPostBySlug, getAllPostSlugs } from "@/lib/markdown";
 import { notFound } from "next/navigation";
 
-interface Props {
-  params: {
-    slug: string;
-  };
+export type ParamsType = Promise<{ slug: string }>;
+
+export async function generateStaticParams() {
+  return getAllPostSlugs();
 }
 
-export default async function BlogPostPage({ params }: Props) {
-  const post = await getBlogPostBySlug(params.slug);
+export default async function PostPage(props: { params: ParamsType }) {
+  const { slug } = await props.params;
+  const post = await getPostBySlug(slug);
 
   if (!post) {
-    notFound();
+    return notFound();
   }
 
   return (
-    <div className="container mx-auto px-4 lg:px-20 py-20 max-w-7xl">
-      <article className="prose prose-lg dark:prose-invert max-w-none">
+    <div className="container mx-auto px-4">
+      <article className="prose prose-lg remove-prose-colors max-w-none">
         {post.title && (
           <div className="pt-16 md:pt-24">
             <div className="max-w-2xl mx-auto">
@@ -36,7 +37,10 @@ export default async function BlogPostPage({ params }: Props) {
           </div>
         )}
 
-        <div dangerouslySetInnerHTML={{ __html: post.contentHtml }} />
+        <div
+          className="mx-auto max-w-4xl"
+          dangerouslySetInnerHTML={{ __html: post.contentHtml }}
+        />
       </article>
     </div>
   );
