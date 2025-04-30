@@ -25,8 +25,8 @@ const PostItem = ({
   return (
     <div className="flex flex-col md:flex-row min-h-[216px] sm:min-h-[241px] md:min-h-[353.5px] lg:min-h-[466px] xl:min-h-[578.5px] border-b first:border-t border-gray-700">
       {/* First column - takes full width on mobile, 2/3 on desktop */}
-      <div className="w-full py-8 md:w-2/3 flex justify-center items-center md:border-r md:border-gray-700">
-        <div className="p-5">
+      <div className="w-full md:w-2/3 flex justify-center items-center md:border-r md:border-gray-700">
+        <div className="px-5 py-8 md:px-10 md:py-16 lg:px-14 lg:py-20">
           <a className="block w-full max-w-[700px] " href={`/projects/${slug}`}>
             <MockupItemLg
               size="lg"
@@ -37,24 +37,10 @@ const PostItem = ({
           </a>
         </div>
       </div>
-      {/* 
-        <div className="ipad-mockup">
-          <div className="ipad-mockup-glass relative w-full h-full overflow-hidden opacity-90">
-            <a className="block w-full h-full" href={`/projects/${slug}`}>
-              <Image
-                src={image || ""}
-                alt={`Project cover image, ${title}`}
-                fill
-                className="object-cover"
-              />
-            </a>
-          </div>
-        </div>
-      </div> */}
 
       {/* Second column - hidden on mobile, 1/3 on desktop */}
       <div className="md:w-1/3 ">
-        <div className="px-6 py-8 lg:px-10 lg:py-16">
+        <div className="px-5 py-8 md:px-10 md:py-16 lg:px-14 lg:py-20">
           <div className="mb-8">
             <div className="flex flex-wrap gap-2">
               {tags?.map((tag, index) => (

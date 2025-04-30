@@ -44,7 +44,7 @@ export const heroProjects: Project[] = [
     title: "Stimme.studio",
     description:
       "This project originated as my bachelor's thesis at the Technical University in Brno. My thesis focused on integration of multiple tools, such as Microsoft Azure Cognito Services.",
-    tags: ["Microsoft Azure", "Svelte", "Stripe", "Next.js"],
+    tags: ["Microsoft Azure", "Svelte", "Stripe"],
     aspectRatio: "16/9",
     image:
       "https://res.cloudinary.com/ddxkqgemr/image/upload/v1746046617/landing_idiv6p.jpg",

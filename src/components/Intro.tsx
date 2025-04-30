@@ -5,10 +5,10 @@ import MachineWriter from "./Machines/MachineWriter";
 export default function Intro() {
   return (
     <section className="max-w-6xl mx-auto px-4 w-full text-left">
-      <div className="py-20 md:py-20 lg:py-24 xl:py-40">
+      <div className="py-20 md:py-20 lg:py-24 xl:py-48">
         <div className="flex flex-col md:flex-row md:justify-between md:items-center gap-8">
           <div className="">
-            <div className="mb-12">
+            <div className="mb-6">
               <h1 className="text-2xl md:text-4xl font-medium">
                 {" "}
                 Hi, I&apos;m Simon Barak
