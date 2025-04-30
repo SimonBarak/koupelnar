@@ -19,7 +19,7 @@ export const heroProjects: Project[] = [
     slug: "graphic-editor-ui",
     id: "graphic-editor-ui",
     description:
-      "One of our most significant achievements at VW was developing a graphic editor for Stable Diffusion. I was responsible for the front-end development, while my colleagues focused on design and back-end. It was a fantastic project, and I learned a lot about the complexity of modern editor tools.",
+      "One of the most significant achievement in our team was development of a graphic editor for Stable Diffusion. I was responsible for the front-end development, while my colleagues focused on design and back-end. It was a fantastic project, and I learned a lot about the complexity of modern editor tools.",
     tags: ["Stable Diffusion", "Svelte", "AWS"],
     aspectRatio: "16/9",
     image:
