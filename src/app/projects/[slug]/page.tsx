@@ -2,6 +2,7 @@ import { allProjects } from "@/data/projects";
 import { notFound } from "next/navigation";
 import MockupItemLg from "@/components/MockupItemLg";
 import Contact from "@/components/Sections/Contact";
+import { AnchorButton } from "@/components/Buttons/AnchorButton";
 
 export type ParamsType = Promise<{ slug: string }>;
 
@@ -34,6 +35,11 @@ export default async function ProjectPage(props: { params: ParamsType }) {
         <div className="max-w-2xl mx-auto">
           <p className="text-lg md:text-xl">{post.description}</p>
         </div>
+      </div>
+      <div className="flex justify-center py-36">
+        <AnchorButton size="large" href="/projects">
+          View all projects
+        </AnchorButton>
       </div>
 
       <section className="py-20">

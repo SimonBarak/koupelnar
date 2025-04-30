@@ -49,9 +49,9 @@ export const heroProjects: Project[] = [
     description:
       "At FCE, I was part of a team specializing in voice assistants. We developed numerous prototypes that combined new AI capabilities with the car interface. Our prototypes helped implement new technologies in the production of Volkswagen cars.",
     tags: ["Mapbox", "LLMs", "Llama", "Svelte"],
-    aspectRatio: "16/9",
+    aspectRatio: "1/1",
     image:
-      "https://res.cloudinary.com/dhxmg9p4i/image/upload/v1737638130/loners/mapbox-2.jpg",
+      "https://res.cloudinary.com/ddxkqgemr/image/upload/v1746025261/T4_rdbopf.jpg",
     year: 2024,
   },
 ];

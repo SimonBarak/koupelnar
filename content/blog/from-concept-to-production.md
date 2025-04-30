@@ -13,7 +13,7 @@ The project began when a team from Audi approached VW’s Future Center Europe (
 
 ![Stable Diffusion Editor](https://res.cloudinary.com/ddxkqgemr/image/upload/v1745941878/versiongallery_s5kh4l.jpg)
 
-My focus throughout the project was front-end development. After careful consideration, we decided to build the application with **Svelte**, and looking back, it was one of the best decisions we made. Svelte offered the flexibility and performance needed for an interactive design environment, and allowed us to move quickly during prototyping as well as production.
+My focus throughout the project was front-end development. After careful consideration, we decided to build the application with Svelte, and looking back, it was one of the best decisions we made. Svelte offered the flexibility and performance needed for an interactive design environment, and allowed us to move quickly during prototyping as well as production.
 
 ![Stable Diffusion Editor](https://res.cloudinary.com/ddxkqgemr/image/upload/v1745942242/Dashboard-Gallery-Prompt_Style_x9xz7j.png)
 

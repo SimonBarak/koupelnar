@@ -55,7 +55,7 @@ export default function Header() {
             </div>
           </div>
           {isOpen && (
-            <nav className="md:hidden py-4">
+            <nav className="md:hidden py-4 h-screen w-screen">
               <div className="flex flex-col gap-4">
                 <div className="text-xl">
                   <Link href="/casestudies" onClick={() => setIsOpen(false)}>

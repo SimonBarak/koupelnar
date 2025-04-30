@@ -1,10 +1,12 @@
-import MockupItemSm from "@/components/MockupItemSm";
+import MockupItemLg from "@/components/MockupItemLg";
 import { allProjects } from "../../data/projects";
 
 export default function Page() {
   return (
     <div className="py-20 px-4 container mx-auto">
-      <h1 className="text-4xl font-medium mb-12 py-12">Project List</h1>
+      <h1 className="text-2xl font-medium py-12 md:py-26 lg:py-32 text-center">
+        Projects
+      </h1>
       <div className="">
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-2 md:gap-4">
           {allProjects.map((post) => (
@@ -13,8 +15,8 @@ export default function Page() {
               key={post.id}
               className="flex flex-col relative"
             >
-              <div className="flex justify-center items-center">
-                <MockupItemSm {...post} />
+              <div className="flex justify-center items-center aspect-square ">
+                <MockupItemLg size="sm" {...post} />
               </div>
               <div className="py-2 px-4 relative md:absolute bottom-0 left-0 right-0 z-10">
                 <div className="flex justify-between">

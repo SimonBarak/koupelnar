@@ -1,10 +1,9 @@
 import Image from "next/image";
 
 interface PostItemProps {
+  size: "sm" | "lg";
   aspectRatio: string;
   title: string;
-  description: string;
-  tags: string[];
   image: string;
   link?: {
     text: string;
@@ -12,28 +11,37 @@ interface PostItemProps {
   };
 }
 
-const MockupItemLg = ({ title, image, aspectRatio }: PostItemProps) => {
+const MockupItemLg = ({ title, image, aspectRatio, size }: PostItemProps) => {
   const dimensions = {
     "1/1": { width: 800, height: 800 },
     "16/9": { width: 1200, height: 675 },
-    "4/3": { width: 1200, height: 900 },
+    "4/3": { width: 1000, height: 900 },
     "3/4": { width: 900, height: 1200 },
     "9/16": { width: 675, height: 1200 },
     "1/2": { width: 800, height: 1600 },
   }[aspectRatio] || { width: 800, height: 800 };
 
+  //const padding = aspectRatio === "1/1" ? "m-8 lg:m-16" : "";
+  const roundedClass = size === "sm" ? "mockup-rounded" : "mockup-rounded-xl";
+  const maxWidth = size === "sm" ? "max-w-sm" : "mockup-rounded-xl";
+  const glassClass = size === "sm" ? "glass" : "glass-xl";
+
   return (
-    <div className="flex">
+    <div className="flex justify-center">
       <div
-        className={`bg-gray-500 border-2 border-gray-500 mx-auto mockup-rounded-xl`}
+        className={`relative  justify-center items-center bg-gray-900 ${glassClass} ${maxWidth} ${roundedClass} p-[2px]`}
       >
-        <Image
-          src={image || ""}
-          alt={`Project cover image, ${title}`}
-          width={dimensions.width}
-          height={dimensions.height}
-          className={`object-contain flex items-center justify-center mockup-rounded-xl`}
-        />
+        <div
+          className={`bg-gray-500 border-2 border-gray-700 mx-auto ${roundedClass}`}
+        >
+          <Image
+            src={image || ""}
+            alt={`Project cover image, ${title}`}
+            width={dimensions.width}
+            height={dimensions.height}
+            className={`object-contain items-center justify-center ${roundedClass}`}
+          />
+        </div>
       </div>
     </div>
   );

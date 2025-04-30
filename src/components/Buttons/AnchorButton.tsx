@@ -15,7 +15,7 @@ export function AnchorButton({
     <a
       href={href}
       className={`rounded-lg font-medium transition-colors 
-                   border-2 border-gray-700 hover:bg-[--gray-3]
+                   border-2 border-gray-700
                    ${sizeClasses[size]}
                   ${className}`}
       {...props}

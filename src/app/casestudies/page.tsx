@@ -24,13 +24,15 @@ export default function Blog() {
 
   return (
     <div className="py-20 px-4 container mx-auto">
-      <h1 className="text-4xl font-medium mb-12 py-12">Case Studies</h1>
+      <h1 className="text-2xl font-medium py-12 md:py-26 lg:py-32 text-center">
+        Case Studies
+      </h1>
       <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
         {posts.map((post, index) => (
           <a
             href={`/casestudies/${post.slug}`}
             key={index}
-            className="rounded-lg overflow-hidden border border-[--slate-6] hover:opacity-80 transition-opacity"
+            className="rounded-xl overflow-hidden border-2 border-gray-700 hover:opacity-80 transition-opacity"
           >
             <Image src={post.image} alt={post.title} width={800} height={450} />
             <div className="p-6">
