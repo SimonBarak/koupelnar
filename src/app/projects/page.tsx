@@ -8,7 +8,7 @@ export default function Page() {
         Projects
       </h1>
       <div className="">
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-2 md:gap-4">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-2 md:gap-4 lg:gap-16">
           {allProjects.map((post) => (
             <a
               href={`/projects/${post.slug}`}

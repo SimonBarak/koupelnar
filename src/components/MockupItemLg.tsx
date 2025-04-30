@@ -23,7 +23,6 @@ const MockupItemLg = ({ title, image, aspectRatio, size }: PostItemProps) => {
 
   //const padding = aspectRatio === "1/1" ? "m-8 lg:m-16" : "";
   const roundedClass = size === "sm" ? "mockup-rounded" : "mockup-rounded-xl";
-  const maxWidth = size === "sm" ? "max-w-sm" : "mockup-rounded-xl";
   const glassClass = size === "sm" ? "glass" : "glass-xl";
 
   // add padding based on aspect ratio and size
@@ -34,7 +33,7 @@ const MockupItemLg = ({ title, image, aspectRatio, size }: PostItemProps) => {
     <div className="flex justify-center">
       <div className={`${padding}`}>
         <div
-          className={`relative  justify-center items-center bg-gray-900  ${glassClass} ${maxWidth} ${roundedClass} p-[2px]`}
+          className={`relative  justify-center items-center bg-gray-900  ${glassClass} ${roundedClass} p-[2px]`}
         >
           <div
             className={`bg-gray-500 border-2 border-gray-700 mx-auto ${roundedClass}`}
