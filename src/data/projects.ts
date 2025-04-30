@@ -19,7 +19,7 @@ export const heroProjects: Project[] = [
     slug: "graphic-editor-ui",
     id: "graphic-editor-ui",
     description:
-      "One of our most significant achievements at VW was developing a graphic editor for Stable Diffusion. I was responsible for the front-end development, while my colleague handled the design and back-end. Despite being a small team, we managed to secure funding over two years. It was a fantastic project, and I learned a lot about the complexity of modern editor tools.",
+      "One of our most significant achievements at VW was developing a graphic editor for Stable Diffusion. I was responsible for the front-end development, while my colleagues focused on design and back-end. It was a fantastic project, and I learned a lot about the complexity of modern editor tools.",
     tags: ["Stable Diffusion", "Svelte", "AWS"],
     aspectRatio: "16/9",
     image:
@@ -27,11 +27,23 @@ export const heroProjects: Project[] = [
     year: 2024,
   },
   {
+    id: "navigation-assistant",
+    slug: "navigation-assistant",
+    title: "Navigation Assistant",
+    description:
+      "At FCE we developed many prototypes of navigation assistants. Combining new AI capabilities with the car interface. Our prototypes helped implement new technologies in the product design of Volkswagen cars.",
+    tags: ["Mapbox", "LLMs", "Llama", "Svelte"],
+    aspectRatio: "16/9",
+    image:
+      "https://res.cloudinary.com/ddxkqgemr/image/upload/v1746047395/T4_nyyeon.jpg",
+    year: 2024,
+  },
+  {
     id: "stimme-studio",
     slug: "stimme-studio",
     title: "Stimme.studio",
     description:
-      "This project originated as my bachelor's thesis at the Technical University in Brno — a text editor for the Azure Voice model. My thesis focused on product development and the integration of multiple tools, such as Microsoft Azure and Stripe. It was my first step toward real-world product development.",
+      "This project originated as my bachelor's thesis at the Technical University in Brno. My thesis focused on integration of multiple tools, such as Microsoft Azure Cognito Services.",
     tags: ["Microsoft Azure", "Svelte", "Stripe", "Next.js"],
     aspectRatio: "16/9",
     image:
@@ -40,18 +52,6 @@ export const heroProjects: Project[] = [
       text: "View landing page",
       url: "https://stimme.studio",
     },
-    year: 2024,
-  },
-  {
-    id: "navigation-assistant",
-    slug: "navigation-assistant",
-    title: "Navigation Assistant",
-    description:
-      "At FCE, I was part of a team specializing in voice assistants. We developed numerous prototypes that combined new AI capabilities with the car interface. Our prototypes helped implement new technologies in the production of Volkswagen cars.",
-    tags: ["Mapbox", "LLMs", "Llama", "Svelte"],
-    aspectRatio: "16/9",
-    image:
-      "https://res.cloudinary.com/ddxkqgemr/image/upload/v1746025261/T4_rdbopf.jpg",
     year: 2024,
   },
 ];
@@ -94,7 +94,7 @@ export const projects: Project[] = [
     tags: ["Microsoft Azure", "Svelte", "Stripe", "Next.js"],
     aspectRatio: "16/9",
     image:
-      "https://res.cloudinary.com/ddxkqgemr/image/upload/v1746044653/T4_bk2uyy.jpg",
+      "https://res.cloudinary.com/ddxkqgemr/image/upload/v1744980283/screenshot-b_c4wniv.png",
     link: {
       text: "View landing page",
       url: "https://stimme.studio",

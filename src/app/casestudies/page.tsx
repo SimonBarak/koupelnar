@@ -25,7 +25,7 @@ export default function Blog() {
   return (
     <div className="py-20 px-4 container mx-auto">
       <h1 className="text-2xl font-medium py-12 md:py-26 lg:py-32 text-center">
-        Case Studies
+        Blog
       </h1>
       <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
         {posts.map((post, index) => (

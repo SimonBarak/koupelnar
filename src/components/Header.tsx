@@ -21,10 +21,10 @@ export default function Header() {
             <div>
               <nav className="hidden md:flex gap-6 items-center">
                 <div className="">
-                  <Link href="/casestudies">Case Studies</Link>
+                  <Link href="/projects">Projects</Link>
                 </div>
                 <div className="">
-                  <Link href="/projects">Projects</Link>
+                  <Link href="/casestudies">Blog</Link>
                 </div>
                 <div className="">
                   <Link href="/#about">About</Link>
@@ -58,13 +58,13 @@ export default function Header() {
             <nav className="md:hidden py-4 h-screen w-screen">
               <div className="flex flex-col gap-4">
                 <div className="text-xl">
-                  <Link href="/casestudies" onClick={() => setIsOpen(false)}>
-                    Case Studies
+                  <Link href="/projects" onClick={() => setIsOpen(false)}>
+                    Projects
                   </Link>
                 </div>
                 <div className="text-xl">
-                  <Link href="/projects" onClick={() => setIsOpen(false)}>
-                    Projects
+                  <Link href="/casestudies" onClick={() => setIsOpen(false)}>
+                    Case Studies
                   </Link>
                 </div>
                 <div className="text-xl">
