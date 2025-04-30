@@ -1,4 +1,3 @@
-import { Box, Text } from "@radix-ui/themes";
 import Image from "next/image";
 
 interface PostItemProps {
@@ -56,32 +55,28 @@ const PostItem = ({
             </div>
           </div>
           <div className="mb-8">
-            <Box>
-              <Text as="div" size="7" weight="medium" className="mb-4">
-                {title}
-              </Text>
+            <div>
+              <h1 className="text-2xl font-medium mb-4">{title}</h1>
               <div className="mb-4">
-                <Text as="div" size="3">
-                  {description}
-                </Text>
+                <p className="text-base">{description}</p>
               </div>
               <div className="mt-4">
                 <a href={"/"} target="_blank" rel="noopener noreferrer">
-                  <Text as="div" size="3" color="blue">
+                  <p className="text-base text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300">
                     View project
-                  </Text>
+                  </p>
                 </a>
               </div>
               {link && (
                 <div className="mt-4">
                   <a href={link.url} target="_blank" rel="noopener noreferrer">
-                    <Text as="div" size="3" color="blue">
+                    <p className="text-base text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300">
                       {link.text}
-                    </Text>
+                    </p>
                   </a>
                 </div>
               )}
-            </Box>
+            </div>
           </div>
           {/* <div className="flex flex-wrap gap-2">
             {tags?.map((tag, index) => (
