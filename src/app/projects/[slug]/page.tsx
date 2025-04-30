@@ -29,7 +29,7 @@ export default async function ProjectPage(props: { params: ParamsType }) {
         </div>
       </div>
       <div>
-        <MockupItemLg {...post} />
+        <MockupItemLg {...post} size="lg" />
       </div>
       <div className="mt-16">
         <div className="max-w-2xl mx-auto">

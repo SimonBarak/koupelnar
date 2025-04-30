@@ -7,8 +7,8 @@ export function AnchorButton({
   size?: "default" | "large";
 }) {
   const sizeClasses = {
-    default: "py-3 px-6",
-    large: "py-4 px-8 text-lg",
+    default: "py-2 px-4",
+    large: "py-3 px-6 text-lg",
   };
 
   return (

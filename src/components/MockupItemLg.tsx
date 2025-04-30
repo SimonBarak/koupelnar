@@ -26,21 +26,27 @@ const MockupItemLg = ({ title, image, aspectRatio, size }: PostItemProps) => {
   const maxWidth = size === "sm" ? "max-w-sm" : "mockup-rounded-xl";
   const glassClass = size === "sm" ? "glass" : "glass-xl";
 
+  // add padding based on aspect ratio and size
+  const padding =
+    size === "sm" ? (aspectRatio === "1/1" ? "p-8 lg:p-16" : "") : "";
+
   return (
     <div className="flex justify-center">
-      <div
-        className={`relative  justify-center items-center bg-gray-900 ${glassClass} ${maxWidth} ${roundedClass} p-[2px]`}
-      >
+      <div className={`${padding}`}>
         <div
-          className={`bg-gray-500 border-2 border-gray-700 mx-auto ${roundedClass}`}
+          className={`relative  justify-center items-center bg-gray-900  ${glassClass} ${maxWidth} ${roundedClass} p-[2px]`}
         >
-          <Image
-            src={image || ""}
-            alt={`Project cover image, ${title}`}
-            width={dimensions.width}
-            height={dimensions.height}
-            className={`object-contain items-center justify-center ${roundedClass}`}
-          />
+          <div
+            className={`bg-gray-500 border-2 border-gray-700 mx-auto ${roundedClass}`}
+          >
+            <Image
+              src={image || ""}
+              alt={`Project cover image, ${title}`}
+              width={dimensions.width}
+              height={dimensions.height}
+              className={`object-contain items-center justify-center ${roundedClass}`}
+            />
+          </div>
         </div>
       </div>
     </div>

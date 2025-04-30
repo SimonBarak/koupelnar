@@ -23,7 +23,7 @@ export const heroProjects: Project[] = [
     tags: ["Stable Diffusion", "Svelte", "AWS"],
     aspectRatio: "16/9",
     image:
-      "https://res.cloudinary.com/dhxmg9p4i/image/upload/v1737638130/loners/editor.jpg",
+      "https://res.cloudinary.com/ddxkqgemr/image/upload/v1746046165/editor_yfxmsr.jpg",
     year: 2024,
   },
   {
@@ -35,7 +35,7 @@ export const heroProjects: Project[] = [
     tags: ["Microsoft Azure", "Svelte", "Stripe", "Next.js"],
     aspectRatio: "16/9",
     image:
-      "https://res.cloudinary.com/dhxmg9p4i/image/upload/v1741167305/loners/y1fkpslirsrqcentzayx.jpg",
+      "https://res.cloudinary.com/ddxkqgemr/image/upload/v1746046617/landing_idiv6p.jpg",
     link: {
       text: "View landing page",
       url: "https://stimme.studio",
@@ -49,7 +49,7 @@ export const heroProjects: Project[] = [
     description:
       "At FCE, I was part of a team specializing in voice assistants. We developed numerous prototypes that combined new AI capabilities with the car interface. Our prototypes helped implement new technologies in the production of Volkswagen cars.",
     tags: ["Mapbox", "LLMs", "Llama", "Svelte"],
-    aspectRatio: "1/1",
+    aspectRatio: "16/9",
     image:
       "https://res.cloudinary.com/ddxkqgemr/image/upload/v1746025261/T4_rdbopf.jpg",
     year: 2024,
@@ -94,7 +94,7 @@ export const projects: Project[] = [
     tags: ["Microsoft Azure", "Svelte", "Stripe", "Next.js"],
     aspectRatio: "16/9",
     image:
-      "https://res.cloudinary.com/ddxkqgemr/image/upload/v1744980283/screenshot-b_c4wniv.png",
+      "https://res.cloudinary.com/ddxkqgemr/image/upload/v1746044653/T4_bk2uyy.jpg",
     link: {
       text: "View landing page",
       url: "https://stimme.studio",
