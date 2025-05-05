@@ -10,8 +10,7 @@ export default function Intro() {
           <div className="">
             <div className="mb-2 md:mb-4">
               <h1 className="text-2xl md:text-4xl font-medium">
-                {" "}
-                Hi, I&apos;m Simon Barak
+                Hi, I am Simon Barak
               </h1>
             </div>
             <div className="mb-20">

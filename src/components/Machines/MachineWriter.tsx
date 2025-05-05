@@ -12,7 +12,7 @@ export default function TextWriter() {
   useEffect(() => {
     const textArrays = [
       "Software Developer",
-      "I am here to build great things",
+      "Ready to build great things",
       "Living in Berlin",
       "Technology Enthusiast",
       "Fullstack Developer",
