@@ -11,10 +11,11 @@ export default function TextWriter() {
 
   useEffect(() => {
     const textArrays = [
+      "Software Developer",
+      "I am here to build great things",
       "Living in Berlin",
       "Technology Enthusiast",
       "Fullstack Developer",
-      "I am here to build exciting things",
     ];
 
     function transfromIntoNextState(state: number) {
@@ -25,7 +26,7 @@ export default function TextWriter() {
 
     const interval = setInterval(() => {
       transfromIntoNextState(currentIndex);
-    }, 7000);
+    }, 5000);
     return () => clearInterval(interval);
   }, [currentIndex]);
 

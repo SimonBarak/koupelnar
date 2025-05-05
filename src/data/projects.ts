@@ -15,7 +15,7 @@ type Project = {
 
 export const heroProjects: Project[] = [
   {
-    title: "Graphic Editor UI",
+    title: "Graphic Editor for Stable Diffusion Models ",
     slug: "graphic-editor-ui",
     id: "graphic-editor-ui",
     description:
@@ -32,7 +32,7 @@ export const heroProjects: Project[] = [
     title: "Navigation Assistant",
     description:
       "At FCE we developed many prototypes of navigation assistants. Combining new AI capabilities with the car interface. Our prototypes helped implement new technologies in the product design of Volkswagen cars.",
-    tags: ["Mapbox", "LLMs", "Llama", "Svelte"],
+    tags: ["Mapbox", "LLMs", "Svelte"],
     aspectRatio: "16/9",
     image:
       "https://res.cloudinary.com/ddxkqgemr/image/upload/v1746047395/T4_nyyeon.jpg",
@@ -44,7 +44,7 @@ export const heroProjects: Project[] = [
     title: "Stimme.studio",
     description:
       "This project originated as my bachelor's thesis at the Technical University in Brno. My thesis focused on integration of multiple tools, such as Microsoft Azure Cognito Services.",
-    tags: ["Microsoft Azure", "Svelte", "Stripe"],
+    tags: ["Azure", "Svelte", "Stripe"],
     aspectRatio: "16/9",
     image:
       "https://res.cloudinary.com/ddxkqgemr/image/upload/v1746046617/landing_idiv6p.jpg",

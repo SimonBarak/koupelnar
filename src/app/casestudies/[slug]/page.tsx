@@ -19,16 +19,15 @@ export default async function PostPage(props: { params: ParamsType }) {
     <div className="container mx-auto px-4">
       <article className="prose prose-lg remove-prose-colors max-w-none">
         {post.title && (
-          <div className="pt-16 md:pt-24">
+          <div className="pt-16 md:pt-24 lg:pt-44">
             <div className="max-w-2xl mx-auto">
               <h1 className="text-4xl font-bold text-center">{post.title}</h1>
               {post.date && (
                 <div className="text-center">
                   <div className="text-gray-500 dark:text-gray-400 mb-8">
-                    {new Date(post.date).toLocaleDateString("en-US", {
+                    {new Date(post.date).toLocaleDateString("en-GB", {
                       year: "numeric",
                       month: "long",
-                      day: "numeric",
                     })}
                   </div>
                 </div>
