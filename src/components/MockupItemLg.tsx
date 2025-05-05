@@ -33,7 +33,7 @@ const MockupItemLg = ({ title, image, aspectRatio, size }: PostItemProps) => {
     <div className="flex justify-center">
       <div className={`${padding}`}>
         <div
-          className={`relative justify-center items-center bg-gray-600 ${glassClass} ${roundedClass} p-[2px]`}
+          className={`relative justify-center items-center bg-gray-600 ${glassClass} ${roundedClass}`}
         >
           <div
             className={`bg-gray-500 border-2 border-gray-600 mx-auto ${roundedClass}`}
