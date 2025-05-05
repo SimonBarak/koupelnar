@@ -43,7 +43,7 @@ export const heroProjects: Project[] = [
     slug: "stimme-studio",
     title: "Stimme.studio",
     description:
-      "This project originated as my bachelor's thesis at the Technical University in Brno. My thesis focused on integration of multiple tools, such as Microsoft Azure Cognito Services.",
+      "The Text-to-Speech Editor originated as my bachelor's thesis at the Technical University in Brno. It is a web application designed to create artificial voice recordings from text. The prototype integrates several tools and services, including Microsoft Azure Cognitive Services and Stripe for payments.",
     tags: ["Azure", "Svelte", "Stripe"],
     aspectRatio: "16/9",
     image:
