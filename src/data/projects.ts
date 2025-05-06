@@ -15,11 +15,11 @@ type Project = {
 
 export const heroProjects: Project[] = [
   {
-    title: "Graphic Editor for Stable Diffusion Models ",
+    title: "Graphic Editor for Stable Diffusion",
     slug: "graphic-editor-ui",
     id: "graphic-editor-ui",
     description:
-      "One of the most significant achievement in our team was development of a graphic editor for Stable Diffusion. I was responsible for the front-end development, while my colleagues focused on design and back-end. It was a fantastic project, and I learned a lot about the complexity of modern editor tools.",
+      "One of our team's most significant achievements was the development of a graphic editor for Stable Diffusion. We built a highly interactive interface that enable designer to create and edit images with Stable Diffusion models. I focused on front-end development using Svelte, while my colleagues handled the design and back-end. It was a great project where I learned a lot about the complexity and architecture of modern editor tools.",
     tags: ["Stable Diffusion", "Svelte", "AWS"],
     aspectRatio: "16/9",
     image:
@@ -31,7 +31,7 @@ export const heroProjects: Project[] = [
     slug: "navigation-assistant",
     title: "Navigation Assistant",
     description:
-      "At FCE we developed many prototypes of navigation assistants. Combining new AI capabilities with the car interface. Our prototypes helped implement new technologies in the product design of Volkswagen cars.",
+      "At FCE, we developed many prototypes of navigation assistants. My work focused on integrating new AI capabilities and building functional prototypes of these assistants. Our models played a key role in bringing innovative technologies into the Volkswagen Group.",
     tags: ["Mapbox", "LLMs", "Svelte"],
     aspectRatio: "16/9",
     image:
@@ -43,7 +43,7 @@ export const heroProjects: Project[] = [
     slug: "stimme-studio",
     title: "Stimme.studio",
     description:
-      "The Text-to-Speech Editor originated as my bachelor's thesis at the Technical University in Brno. It is a web application designed to create artificial voice recordings from text. The prototype integrates several tools and services, including Microsoft Azure Cognitive Services and Stripe for payments.",
+      "This Text-to-Speech editor originated as my bachelor's thesis at the Technical University in Brno. It is a web application designed to generate artificial voice recordings from text. The prototype integrates several tools and services, including Microsoft Azure Cognitive Services for speech synthesis and Stripe for handling payments.",
     tags: ["Azure", "Svelte", "Stripe"],
     aspectRatio: "16/9",
     image:
@@ -62,7 +62,7 @@ export const projects: Project[] = [
     slug: "stripe-pay-gate",
     title: "Stripe Pay Gate",
     description:
-      "Development of a simple checkout flow, users log in with a magic email link, then pay via Stripe Checkout using Apple Pay or card—no subscriptions, no long forms, smooth and quick experience.",
+      "The implementation of a simple checkout flow can be divided into three steps: users log in via a email link, then proceed to payment through Stripe Checkout using Apple Pay or a credit card. The project involved building both the authentication and payment systems.",
     tags: ["Ethereum", "NFT"],
     aspectRatio: "16/19",
     image:
@@ -74,7 +74,7 @@ export const projects: Project[] = [
     slug: "stimme-editor",
     title: "Stimme Editor",
     description:
-      "Stimme editor is built with React and follows modern principles of modular UI architecture. Its core is an enhanced text editor, purpose-built for generating voice outputs. Users can write and edit text while selecting from a list of available Azure voices and voice styles. Each voice offers distinct tones and accents, making the editor ideal for prototyping voice content, audiobooks, or interactive applications.",
+      "The Stimme editor is built with React and follows modern principles of modular UI architecture. At its core is a custom-enhanced text editor designed specifically for generating voice outputs. Users can write and edit text while selecting from a variety of Azure voices and voice styles. Each voice offers distinct tones and accents, making the editor ideal for prototyping voice content, audiobooks, or interactive applications.",
     tags: ["Microsoft Azure", "Svelte", "Stripe", "Next.js"],
     aspectRatio: "16/9",
     image:
@@ -90,7 +90,7 @@ export const projects: Project[] = [
     slug: "voice-assistant-ui",
     title: "Voice Assistant",
     description:
-      "SEM is a concept of an intelligent travel companion designed to interact naturally with the driver. As a prototype developer, I was part of a cross-functional team responsible for integrating an AI assistant into a concept car, showcased at Future Mobility Days. The project explored how conversational AI can enhance the in-car experience, enabling intuitive voice interactions. We leveraged multiple AI models—including speech recognition, natural language understanding, and voice synthesis—to build a functional, real-time speech assistant prototype tailored for automotive use.",
+      "SEM is a concept of an intelligent travel companion designed to interact naturally with the driver. As a prototype developer, I was part of a cross-functional team responsible for integrating an AI assistant into a concept car, showcased at Future Mobility Days in Wolfsburg. The project explored how conversational AI can enhance the in-car experience, enabling intuitive voice interactions. We leveraged multiple AI models—including speech recognition, natural language understanding, and voice synthesis.",
     tags: ["Microsoft Azure", "Svelte", "Stripe", "Next.js"],
     aspectRatio: "16/9",
     image:
