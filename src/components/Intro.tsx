@@ -5,7 +5,7 @@ import MachineWriter from "./Machines/MachineWriter";
 export default function Intro() {
   return (
     <section className="max-w-6xl mx-auto px-4 w-full text-left">
-      <div className="py-24 md:py-28 lg:py-48 xl:py-56">
+      <div className="py-32 md:py-48 lg:py-56 xl:py-64">
         <div className="flex flex-col md:flex-row md:justify-between md:items-center gap-8">
           <div className="">
             <div className="mb-2 md:mb-4">

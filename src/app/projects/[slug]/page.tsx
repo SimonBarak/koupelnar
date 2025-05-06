@@ -1,6 +1,6 @@
 import { allProjects } from "@/data/projects";
 import { notFound } from "next/navigation";
-import MockupItemLg from "@/components/MockupItemLg";
+import MockupItemLg from "@/components/MockupItem";
 import Contact from "@/components/Sections/Contact";
 import { AnchorButton } from "@/components/Buttons/AnchorButton";
 

@@ -1,4 +1,4 @@
-import MockupItemLg from "./MockupItemLg";
+import MockupItemLg from "./MockupItem";
 
 interface PostItemProps {
   title: string;

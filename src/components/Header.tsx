@@ -8,8 +8,8 @@ export default function Header() {
 
   return (
     <header className="fixed top-0 w-full z-50">
-      <div className="container">
-        <div className="">
+      <div className={`${isOpen ? "cbg-1" : ""}`}>
+        <div className="container">
           <div className="flex justify-between items-center">
             <div className="py-4">
               <Link href={"/"}>
@@ -34,56 +34,56 @@ export default function Header() {
                     <Link href="/#contact">Contact</Link>
                   </div>
                 </nav>
-                <button
-                  onClick={() => setIsOpen(!isOpen)}
-                  className="md:hidden p-2"
-                >
-                  <svg
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                  >
-                    {isOpen ? (
-                      <path d="M6 18L18 6M6 6l12 12" />
-                    ) : (
-                      <path d="M4 6h16M4 12h16M4 18h16" />
-                    )}
-                  </svg>
-                </button>
               </div>
             </div>
+            <button
+              onClick={() => setIsOpen(!isOpen)}
+              className="md:hidden py-2"
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+              >
+                {isOpen ? (
+                  <path d="M6 18L18 6M6 6l12 12" />
+                ) : (
+                  <path d="M4 6h16M4 12h16M4 18h16" />
+                )}
+              </svg>
+            </button>
           </div>
-          {isOpen && (
-            <nav className="md:hidden py-4 h-screen w-screen">
-              <div className="flex flex-col gap-4">
-                <div className="text-xl">
-                  <Link href="/projects" onClick={() => setIsOpen(false)}>
-                    Projects
-                  </Link>
-                </div>
-                <div className="text-xl">
-                  <Link href="/casestudies" onClick={() => setIsOpen(false)}>
-                    Case Studies
-                  </Link>
-                </div>
-                <div className="text-xl">
-                  <Link href="/#about" onClick={() => setIsOpen(false)}>
-                    About
-                  </Link>
-                </div>
-                <div className="text-xl">
-                  <Link href="/#contact" onClick={() => setIsOpen(false)}>
-                    Contact
-                  </Link>
-                </div>
-              </div>
-            </nav>
-          )}
         </div>
       </div>
+      {isOpen && (
+        <nav className="md:hidden h-screen w-screen backdrop-blur-[20px] supports-[backdrop-filter]:bg-[--slate-1]/90">
+          <div className="flex flex-col gap-4 p-5">
+            <div className="text-xl font-medium">
+              <Link href="/projects" onClick={() => setIsOpen(false)}>
+                Projects
+              </Link>
+            </div>
+            <div className="text-xl font-medium">
+              <Link href="/casestudies" onClick={() => setIsOpen(false)}>
+                Case Studies
+              </Link>
+            </div>
+            <div className="text-xl font-medium">
+              <Link href="/#about" onClick={() => setIsOpen(false)}>
+                About
+              </Link>
+            </div>
+            <div className="text-xl font-medium">
+              <Link href="/#contact" onClick={() => setIsOpen(false)}>
+                Contact
+              </Link>
+            </div>
+          </div>
+        </nav>
+      )}
     </header>
   );
 }

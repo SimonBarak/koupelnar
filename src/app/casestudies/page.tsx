@@ -32,7 +32,7 @@ export default function Blog() {
           <a
             href={`/casestudies/${post.slug}`}
             key={index}
-            className="rounded-xl overflow-hidden border-2 border-gray-700 hover:opacity-80 transition-opacity"
+            className="rounded-xl overflow-hidden border-2 cbg-4 hover:opacity-80 transition-opacity"
           >
             <Image src={post.image} alt={post.title} width={800} height={450} />
             <div className="p-6">

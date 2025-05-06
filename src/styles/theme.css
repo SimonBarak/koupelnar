@@ -2,7 +2,7 @@
   --background: #fff9f3;
   --foreground: #000000;
   --line: #e5e5e5;
-  --cbg-4: #d8d8dd;
+  --cbg-4: #f0eae5;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -21,9 +21,8 @@
 }
 
 [data-theme="light"] {
-  --background: #ffffff;
+  --background: #fff9f3;
   --foreground: #000000;
-
   --line: #e5e5e5;
 }
 
@@ -34,6 +33,10 @@ body {
 
 .border-gray-88 {
   border-color: var(--line);
+}
+
+.cbg-1 {
+  background-color: var(--background);
 }
 
 .cbg-4 {

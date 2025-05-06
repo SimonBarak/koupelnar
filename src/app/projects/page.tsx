@@ -1,6 +1,6 @@
 "use client";
 
-import MockupItemLg from "@/components/MockupItemLg";
+import MockupItemLg from "@/components/MockupItem";
 import { allProjects } from "../../data/projects";
 // import { useEffect } from "react";
 
