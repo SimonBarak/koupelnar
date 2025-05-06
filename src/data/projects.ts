@@ -188,9 +188,9 @@ export const projects: Project[] = [
   {
     id: "work-for-czech-prosecutor-institute",
     slug: "work-for-czech-prosecutor-institute",
-    title: "Work for Czech Prosecutor institute",
+    title: "Work for Czech Prosecutor Institute",
     description:
-      "During my studies, I won a competition that led to my role as the identity and web designer for the Czech Prosecutor's Institute. I continued to collaborate with the institute throughout my academic years.",
+      "During my studies, I was fortunate to win a competition that led to a role as the identity and web designer for the Czech Prosecutor's Institute. I continued to collaborate with the institute on their online presence in a long-term partnership.",
     tags: ["System Design", "Web Development"],
     aspectRatio: "16/9",
     image:
