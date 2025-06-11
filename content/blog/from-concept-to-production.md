@@ -5,11 +5,11 @@ date: "2024-03-20"
 
 ![Stable Diffusion Editor](https://res.cloudinary.com/ddxkqgemr/image/upload/v1745941816/editor_ieu8o4.jpg)
 
-One of the most rewarding projects I’ve worked on at VW was the development of a graphic editor built around the Stable Diffusion model. Our small but dedicated team consisted, were I was responsible for the early concept and front-end development, while my colleague focused on design and back-end development. Together, we managed to secure funding for over two years, which allowed us to take the project from an early concept all the way to a fully functional production tool. It was an incredible journey, and I learned a lot about the complexity and challenges of modern development.
+One of our most significant achievements was the development of a graphic editor for Stable Diffusion. Together with my team, we managed to secure funding for over two years, which allowed us to take the project from an early concept all the way to a fully functional production tool. It was an incredible journey, and I learned a lot about the complexity and challenges of modern development.
 
 ![Stable Diffusion Editor](https://res.cloudinary.com/ddxkqgemr/image/upload/v1745942145/Dashboard__Gallery-ControlNet_bqndae.png)
 
-The project began when a team from Audi approached VW’s Future Center Europe (FCE) with an exciting offer: to create a concept for a new design tool that would harness the power of Stable Diffusion to support automotive designers. Early on, we explored the model’s core capabilities and quickly defined a clear direction for the editor — one that guided us through the following two years of development.
+The project began when a team from Audi approached VW’s Future Center Europe (FCE) with an exciting offer: to create a concept for a new design tool that would harness the power of Stable Diffusion and support automotive designers. Early on, we explored the model’s core capabilities and quickly defined a clear direction for the editor.
 
 ![Stable Diffusion Editor](https://res.cloudinary.com/ddxkqgemr/image/upload/v1745941878/versiongallery_s5kh4l.jpg)
 
