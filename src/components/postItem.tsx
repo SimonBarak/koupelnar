@@ -3,6 +3,7 @@ import MockupItemLg from "./MockupItem";
 interface PostItemProps {
   title: string;
   description: string;
+  shortdescription: string;
   tags: string[];
   image: string;
   link?: {
@@ -15,12 +16,12 @@ interface PostItemProps {
 
 const PostItem = ({
   title,
-  description,
   tags,
   image,
   link,
   slug,
   aspectRatio,
+  shortdescription,
 }: PostItemProps) => {
   return (
     <div className="flex flex-col md:flex-row min-h-[216px] sm:min-h-[241px] md:min-h-[353.5px] lg:min-h-[466px] xl:min-h-[578.5px] border-b-2 first:border-t-2  border-gray-88">
@@ -45,7 +46,7 @@ const PostItem = ({
             <div>
               <h1 className="text-2xl font-medium mb-4">{title}</h1>
               <div className="">
-                <p className="text-base">{description}</p>
+                <p className="text-base">{shortdescription}</p>
               </div>
               {link && (
                 <div className="mt-8">

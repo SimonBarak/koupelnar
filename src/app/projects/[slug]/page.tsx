@@ -18,7 +18,7 @@ export default async function ProjectPage(props: { params: ParamsType }) {
     <div className="container mx-auto px-4 lg:px-40 py-20 max-w-7xl">
       <div className="pt-16">
         <div className="max-w-2xl mx-auto">
-          <h1 className="text-4xl font-medium text-center mb-4 lg:mb-8">
+          <h1 className="text-2xl md:text-4xl font-medium text-center mb-4 lg:mb-8">
             {post.title}
           </h1>
           <div className="text-center">

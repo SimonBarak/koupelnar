@@ -21,7 +21,11 @@ export default async function PostPage(props: { params: ParamsType }) {
         {post.title && (
           <div className="pt-16 md:pt-24 lg:pt-44">
             <div className="max-w-2xl mx-auto">
-              <h1 className="text-4xl font-bold text-center">{post.title}</h1>
+              <div className="pt-12">
+                <h1 className="text-2xl md:text-4xl font-medium text-center mb-4 lg:mb-8">
+                  {post.title}
+                </h1>
+              </div>
               {post.date && (
                 <div className="text-center">
                   <div className="text-gray-500 dark:text-gray-400 mb-8">
