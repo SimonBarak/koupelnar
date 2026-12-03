@@ -1,26 +1,23 @@
-import ContactButtons from "./Groups/ContactButtons";
-import MachineWriter from "./Machines/MachineWriter";
-
-//import StartButton from "./StartButton";
 export default function Intro() {
   return (
-    <section className="max-w-6xl mx-auto px-4 w-full text-left">
-      <div className="py-32 md:py-48 lg:py-56 xl:py-64">
-        <div className="flex flex-col md:flex-row md:justify-between md:items-center gap-8">
-          <div className="">
-            <div className="mb-2 md:mb-4">
-              <h1 className="text-2xl md:text-4xl font-medium">
-                Hi, I&apos;m Simon Barak
-              </h1>
-            </div>
-            <div className="mb-20">
-              <h2 className="text-2xl md:text-4xl font-medium">
-                <span>{">"}</span> <MachineWriter />
-              </h2>
-            </div>
-            <div className="">
-              <ContactButtons />
-            </div>
+    <section className="w-full max-w-7xl mx-auto px-6 md:px-10 lg:px-16 text-left">
+      <div className="flex flex-col justify-center py-36 md:py-52 lg:py-64 ">
+        {/* Main typography */}
+        <div className="max-w-6xl">
+          <h1 className="text-4xl md:text-6xl lg:text-8xl leading-[0.97] tracking-[-0.045em] font-medium">
+            Realizace koupelen
+            <br className="block" />
+            <span> bez kompromisů</span>
+          </h1>
+
+          <div className="mt-8 md:mt-12 flex flex-col md:flex-row md:items-end md:justify-between gap-8">
+            <h2 className="max-w-2xl text-2xl md:text-3xl lg:text-4xl leading-[1.2] tracking-[-0.04em] font-normal ">
+              velkoformátové obklady, poctivě a do detailů.
+            </h2>
+
+            <p className="max-w-xs text-sm md:text-base leading-relaxed text-neutral-500">
+              Ostrava, Havířov, Třinec
+            </p>
           </div>
         </div>
       </div>
