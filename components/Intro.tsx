@@ -23,7 +23,7 @@ export default function Intro() {
           {/* Main heading */}
           <h1
             id="hero-heading"
-            className="text-2xl sm:text-2xl md:text-6xl lg:text-8xl font-medium text-yellow-50 leading-[1.05] tracking-[-0.04em]"
+            className="text-4xl md:text-6xl lg:text-8xl font-medium text-yellow-50 leading-[1.05] tracking-[-0.04em]"
           >
             Obkladačské práce
             <br />
