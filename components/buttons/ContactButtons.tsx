@@ -4,22 +4,29 @@ export default function ContactButtons() {
   return (
     <div>
       <div className="flex flex-wrap gap-2 items-baseline">
-        <AnchorButton href="/">
+        <a
+          href="tel:+420777654224"
+          className="rounded-lg font-medium transition-colors border-2 border-gray-700 py-2 px-4"
+        >
           <div className="flex gap-2">
             <svg
               xmlns="http://www.w3.org/2000/svg"
-              width="24"
-              height="24"
-              fill="currentColor"
-              viewBox="0 0 16 16"
+              className="h-5 w-5"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              strokeWidth="1.8"
             >
-              <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z" />
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                d="M3 5a2 2 0 012-2h3.28a1 1 0 01.95.68l1.5 4.5a1 1 0 01-.5 1.2l-2.1 1.05a11.04 11.04 0 005.42 5.42l1.05-2.1a1 1 0 011.2-.5l4.5 1.5a1 1 0 01.68.95V19a2 2 0 01-2 2h-1C9.16 21 3 14.84 3 7V5z"
+              />
             </svg>
-
             <span>777 654 224</span>
           </div>
-        </AnchorButton>
-        <AnchorButton href="https://github.com/simonbarak">
+        </a>
+        <AnchorButton href="https://www.instagram.com/koupelnarcz/">
           <div className="flex gap-2">
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -33,7 +40,7 @@ export default function ContactButtons() {
             <span>Instagram</span>
           </div>
         </AnchorButton>
-        <AnchorButton href="/">
+        <div className="rounded-lg font-medium transition-colors border-2 border-gray-700 py-2 px-4">
           <div className="flex gap-2">
             <svg
               width="24"
@@ -54,7 +61,7 @@ export default function ContactButtons() {
 
             <span>barak.simon.as@gmail.com</span>
           </div>
-        </AnchorButton>
+        </div>
       </div>
     </div>
   );

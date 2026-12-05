@@ -8,20 +8,20 @@ export default function Services() {
         images={[
           {
             src: "https://res.cloudinary.com/dhxmg9p4i/image/upload/v1796463903/koupelnar/k1.webp",
-            alt: "Moderní návrh koupelny s velkoformátovým obkladem a sprchovým koutem",
+            alt: "Realizace moderní koupelny – pokládka velkoformátové dlažby a obkladů, obkladačské práce",
           },
 
           {
             src: "https://res.cloudinary.com/dhxmg9p4i/image/upload/v1796463905/koupelnar/k2.webp",
-            alt: "Venkovní schody u bytového domu",
+            alt: "Obložený sprchový kout s nikou a precizně provedenými kamenickými rohy",
           },
           {
             src: "https://res.cloudinary.com/dhxmg9p4i/image/upload/v1796463906/koupelnar/k3.webp",
-            alt: "Detail kamenického rohu",
+            alt: "Detail obložení vany keramickými obklady – profesionální realizace koupelny",
           },
           {
             src: "https://res.cloudinary.com/dhxmg9p4i/image/upload/v1796464747/koupelnar/k4.webp",
-            alt: "Detail kamenického rohu",
+            alt: "Skrytá servisní dvířka v koupelně elegantně zabudovaná do keramického obkladu",
           },
         ]}
       />

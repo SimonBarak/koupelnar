@@ -19,7 +19,7 @@ export default function Services() {
 
             <div className="flex flex-col gap-3 text-sm">
               <a
-                href="tel:+420123456789"
+                href="tel:+420777654224"
                 className="hover:text-white transition"
               >
                 Tel: +420 777 654 224

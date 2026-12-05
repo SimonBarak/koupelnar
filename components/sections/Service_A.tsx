@@ -8,24 +8,24 @@ export default function Services() {
     >
       <div>
         <ImageGallery
-          title="Návrhy"
+          title="Návrhy koupelen a 3D vizualizace"
           images={[
             {
               src: "https://res.cloudinary.com/dhxmg9p4i/image/upload/v1796463890/koupelnar/e0.webp",
-              alt: "Koupelana, Ostrava Poruba",
+              alt: "3D návrh moderní koupelny na míru před realizací obkladů a dlažby",
             },
 
             {
               src: "https://res.cloudinary.com/dhxmg9p4i/image/upload/v1796463891/koupelnar/e1.webp",
-              alt: "Koupelana, Havířov",
+              alt: "3D vizualizace koupelny s moderními keramickými obklady a dlažbou",
             },
             {
               src: "https://res.cloudinary.com/dhxmg9p4i/image/upload/v1796463893/koupelnar/e2.webp",
-              alt: "Koupelana, Ostrava Poruba",
+              alt: "Návrh koupelny na míru s moderním designem a velkoformátovými obklady",
             },
             {
               src: "https://res.cloudinary.com/dhxmg9p4i/image/upload/v1796463914/koupelnar/n3.webp",
-              alt: "Koupelana, Ostrava Poruba",
+              alt: "3D návrh koupelny s rozmístěním obkladů, dlažby a koupelnového vybavení",
             },
           ]}
         />

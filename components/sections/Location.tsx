@@ -17,7 +17,7 @@ export default function Location() {
                 className="text-4xl md:text-5xl font-medium mb-8 leading-tight"
               >
                 Ostrava, Havířov
-                <br />a Český Těšín
+                <br />a Třinec
               </h2>
 
               <div className="md:text-xl">
@@ -36,7 +36,7 @@ export default function Location() {
             <div className="flex flex-1 md:w-2/3 justify-center items-center md:p-16">
               <img
                 src="https://res.cloudinary.com/dhxmg9p4i/image/upload/v1796464888/koupelnar/beskydy-b.webp"
-                alt="Beskydy jsou moje oblast působnosti – Ostrava, Havířov a Český Těšín"
+                alt="Beskydy jsou moje oblast působnosti – Ostrava, Havířov a Třinec"
                 className="w-full h-full object-cover"
               />
             </div>
