@@ -35,7 +35,7 @@ export default function ImageGallery({
   };
 
   return (
-    <div className="w-full px-2 md:px-20 lg:px-36 py-6 md:py-12 xl:py-24">
+    <div className="w-full px-2 md:px-20 lg:px-36">
       <section className="w-full max-w-6xl mx-auto">
         <div className="w-full flex items-center justify-between mb-8">
           <h2 className="text-xl md:text-2xl font-medium">{title}</h2>

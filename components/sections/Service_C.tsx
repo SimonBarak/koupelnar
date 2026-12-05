@@ -2,7 +2,10 @@ import ImageGallery from "./ImageGallery";
 
 export default function Services() {
   return (
-    <section id="realizace" className=" bg-yellow-50 text-black">
+    <section
+      id="realizace"
+      className=" bg-yellow-50 text-black py-6 md:py-12 xl:py-24"
+    >
       <ImageGallery
         title="Koupelny"
         images={[

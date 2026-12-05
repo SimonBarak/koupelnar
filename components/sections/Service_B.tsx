@@ -4,7 +4,7 @@ export default function Services() {
   return (
     <section
       id="dlazby"
-      className=" bg-yellow-50 text-black border-t-2 border-gray-200"
+      className=" bg-yellow-50 text-black pb-6 md:pb-12 xl:pb-24"
     >
       <ImageGallery
         title="Dlažby"
