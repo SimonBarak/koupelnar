@@ -1,5 +1,3 @@
-import Image from "next/image";
-
 export default function Location() {
   return (
     <div className="">
@@ -36,12 +34,10 @@ export default function Location() {
 
             {/* Map image */}
             <div className="flex flex-1 md:w-2/3 justify-center items-center md:p-16">
-              <Image
-                src="/images/beskydy-b.webp"
+              <img
+                src="https://res.cloudinary.com/dhxmg9p4i/image/upload/v1796464888/koupelnar/beskydy-b.webp"
                 alt="Beskydy jsou moje oblast působnosti – Ostrava, Havířov a Český Těšín"
-                width={200}
-                height={300}
-                className="w-full max-w-xl h-auto object-contain"
+                className="w-full h-full object-cover"
               />
             </div>
           </div>

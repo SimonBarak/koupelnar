@@ -2,21 +2,28 @@ import ImageGallery from "./ImageGallery";
 
 export default function Services() {
   return (
-    <section id="realizace" className=" bg-yellow-50 text-black">
+    <section
+      id="realizace"
+      className=" bg-yellow-50 text-black border-t-2 border-gray-200"
+    >
       <ImageGallery
-        title="Realizace"
+        title="Dlažby"
         images={[
           {
-            src: "/images/gallery/r1.webp",
+            src: "https://res.cloudinary.com/dhxmg9p4i/image/upload/v1796463901/koupelnar/e6.webp",
             alt: "Moderní návrh koupelny s velkoformátovým obkladem a sprchovým koutem",
           },
 
           {
-            src: "/images/gallery/r2.webp",
+            src: "https://res.cloudinary.com/dhxmg9p4i/image/upload/v1796463898/koupelnar/e4.webp",
             alt: "Venkovní schody u bytového domu",
           },
           {
-            src: "/images/gallery/r4.webp",
+            src: "https://res.cloudinary.com/dhxmg9p4i/image/upload/v1796463886/koupelnar/d3.webp",
+            alt: "Detail kamenického rohu",
+          },
+          {
+            src: "https://res.cloudinary.com/dhxmg9p4i/image/upload/v1796463888/koupelnar/d4.webp",
             alt: "Detail kamenického rohu",
           },
         ]}

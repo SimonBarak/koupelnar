@@ -77,23 +77,18 @@ export default function Header() {
         <nav className="md:hidden h-screen w-screen backdrop-blur-[20px] supports-[backdrop-filter]:bg-[--slate-1]/90">
           <div className="flex flex-col gap-4 p-5">
             <div className="text-2xl font-medium">
-              <Link href="/projects" onClick={() => setIsOpen(false)}>
+              <Link href="#navrhy" onClick={() => setIsOpen(false)}>
                 Návrhy
               </Link>
             </div>
             <div className="text-2xl font-medium">
-              <Link href="/casestudies" onClick={() => setIsOpen(false)}>
-                Projekty
+              <Link href="#realizace" onClick={() => setIsOpen(false)}>
+                Realizace
               </Link>
             </div>
             <div className="text-2xl font-medium">
-              <Link href="/#about" onClick={() => setIsOpen(false)}>
-                About
-              </Link>
-            </div>
-            <div className="text-2xl font-medium">
-              <Link href="/#kontakt" onClick={() => setIsOpen(false)}>
-                Contact
+              <Link href="#kontakt" onClick={() => setIsOpen(false)}>
+                Kontakt
               </Link>
             </div>
           </div>

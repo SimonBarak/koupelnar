@@ -1,4 +1,3 @@
-import Image from "next/image";
 import ContactButtons from "../buttons/ContactButtons";
 
 export default function Contact() {
@@ -15,8 +14,8 @@ export default function Contact() {
               <p className="text-lg max-w-2xl">
                 Plánujete projekt nebo hledáte vhodné řešení? Rád se s vámi
                 nezávazně setkám a společně probereme možnosti spolupráce.
-                Nejjednodušší způsob, jak mě kontaktovat, je zavolat na 777 654
-                224. Domluvíme si termín, který vám bude vyhovovat.
+                Nejjednodušší způsob, jak mě kontaktovat, je zavolat a domluvit
+                si schůzku.
               </p>
             </div>
             <div className="flex flex-wrap items-baseline">
@@ -24,13 +23,11 @@ export default function Contact() {
             </div>
           </div>
 
-          <div className="flex flex-1 md:w-2/3 justify-center items-center">
-            <Image
-              src="/images/portrait_a.webp"
-              alt="Simon Barak profile picture"
-              width={200}
-              height={300}
-              className="w-full max-w-72 object-cover"
+          <div className="flex flex-1 md:w-2/3 justify-center items-center md:p-16">
+            <img
+              src="https://res.cloudinary.com/dhxmg9p4i/image/upload/v1796465046/koupelnar/portrait_a.webp"
+              alt="Beskydy jsou moje oblast působnosti – Ostrava, Havířov a Český Těšín"
+              className="w-full h-full object-cover"
             />
           </div>
         </div>
