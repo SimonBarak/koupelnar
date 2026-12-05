@@ -8,7 +8,7 @@ export default function Services() {
     >
       <div>
         <ImageGallery
-          title="Návrhy koupelen a 3D vizualizace"
+          title="Návrhy koupelen"
           images={[
             {
               src: "https://res.cloudinary.com/dhxmg9p4i/image/upload/v1796463890/koupelnar/e0.webp",
