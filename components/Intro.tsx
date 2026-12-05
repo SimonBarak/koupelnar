@@ -57,9 +57,6 @@ export default function Intro() {
               className="inline-flex items-center justify-center px-6 sm:px-7 py-4 bg-yellow-50 text-neutral-950 text-sm sm:text-base font-medium hover:bg-yellow-100 transition-colors"
             >
               Prohlédnout realizace
-              <span className="ml-3" aria-hidden="true">
-                ↗
-              </span>
             </a>
 
             <a
@@ -67,9 +64,6 @@ export default function Intro() {
               className="inline-flex items-center justify-center px-6 sm:px-7 py-4 border border-yellow-50/40 text-yellow-50 text-sm sm:text-base font-medium hover:bg-yellow-50 hover:text-neutral-950 transition-colors"
             >
               Nezávazně poptat realizaci
-              <span className="ml-3" aria-hidden="true">
-                ↗
-              </span>
             </a>
           </div>
         </div>

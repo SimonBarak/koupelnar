@@ -23,7 +23,7 @@ export default function Contact() {
             </div>
           </div>
 
-          <div className="flex flex-1 md:w-2/3 justify-center items-center md:p-16">
+          <div className="flex flex-1 md:w-2/3 justify-center items-center md:p-16 max-w-96">
             <img
               src="https://res.cloudinary.com/dhxmg9p4i/image/upload/v1796465046/koupelnar/portrait_a.webp"
               alt="Beskydy jsou moje oblast působnosti – Ostrava, Havířov a Třinec"

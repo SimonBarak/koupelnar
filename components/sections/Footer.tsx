@@ -9,8 +9,9 @@ export default function Services() {
               Koupelnar.cz
             </h3>
             <p className="text-sm text-gray-400">
-              © 2026 Simon Barak. Všechny prává vyhrazena.
+              Realizace obkladů a dlažeb. Ostrava a okolí.
             </p>
+            <p className="text-sm text-gray-400">© 2026 Šimon Bařák.</p>
           </div>
 
           {/* Contact */}
